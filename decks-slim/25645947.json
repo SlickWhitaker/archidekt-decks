@@ -107,20 +107,6 @@
       "text": "{T}: Add one mana of any color in your commander's color identity."
     },
     {
-      "name": "Archivist of Oghma",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "White"
-      ],
-      "colorIdentity": [
-        "White"
-      ],
-      "manaValue": 2,
-      "type": "Creature — Cleric Halfling",
-      "text": "Flash\nWhenever an opponent searches their library, you gain 1 life and draw a card."
-    },
-    {
       "name": "Arid Mesa",
       "quantity": 1,
       "board": "main",
@@ -358,20 +344,6 @@
       "text": "Destroy target creature. A creature destroyed this way can't be regenerated.\nOverload {2}{W}{W} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")"
     },
     {
-      "name": "Delney, Streetwise Lookout",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "White"
-      ],
-      "colorIdentity": [
-        "White"
-      ],
-      "manaValue": 3,
-      "type": "Legendary Creature — Human Scout",
-      "text": "Creatures you control with power 2 or less can't be blocked by creatures with power 3 or greater.\nIf a triggered ability of a creature you control with power 2 or less triggers, that ability triggers an additional time."
-    },
-    {
       "name": "Demonic Tutor",
       "quantity": 1,
       "board": "main",
@@ -582,20 +554,6 @@
       "manaValue": 3,
       "type": "Enchantment",
       "text": "Skip your draw step.\nWhenever you discard a card, exile that card from your graveyard.\nPay 1 life: Exile the top card of your library face down. Put that card into your hand at the beginning of your next end step."
-    },
-    {
-      "name": "Ocelot Pride",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "White"
-      ],
-      "colorIdentity": [
-        "White"
-      ],
-      "manaValue": 1,
-      "type": "Creature — Cat",
-      "text": "First strike, lifelink\nAscend (If you control ten or more permanents, you get the city's blessing for the rest of the game.)\nAt the beginning of your end step, if you gained life this turn, create a 1/1 white Cat creature token. Then if you have the city's blessing, for each token you control that entered this turn, create a token that's a copy of it."
     },
     {
       "name": "Path of Ancestry",
@@ -1212,20 +1170,6 @@
       "text": "{T}: Add {C}.\n{T}: Add {W} or {B}. Activate only if you control a Swamp."
     },
     {
-      "name": "Lightning Bolt",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Red"
-      ],
-      "colorIdentity": [
-        "Red"
-      ],
-      "manaValue": 1,
-      "type": "Instant",
-      "text": "Lightning Bolt deals 3 damage to any target."
-    },
-    {
       "name": "Shattered Sanctum",
       "quantity": 1,
       "board": "main",
@@ -1237,6 +1181,64 @@
       "manaValue": 0,
       "type": "Land",
       "text": "This land enters tapped unless you control two or more other lands.\n{T}: Add {W} or {B}."
+    },
+    {
+      "name": "Indulgent Aristocrat",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 1,
+      "type": "Creature — Vampire Noble",
+      "text": "Lifelink\n{2}, Sacrifice a creature: Put a +1/+1 counter on each Vampire you control."
+    },
+    {
+      "name": "Legion Lieutenant",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "White",
+        "Black"
+      ],
+      "colorIdentity": [
+        "White",
+        "Black"
+      ],
+      "manaValue": 2,
+      "type": "Creature — Knight Vampire",
+      "text": "Other Vampires you control get +1/+1."
+    },
+    {
+      "name": "Bloodline Keeper // Lord of Lineage",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 4,
+      "type": "Creature — Vampire",
+      "text": "Bloodline Keeper: Flying\n{T}: Create a 2/2 black Vampire creature token with flying.\n{B}: Transform this creature. Activate only if you control five or more Vampires. | Lord of Lineage: Flying\nOther Vampire creatures you control get +2/+2.\n{T}: Create a 2/2 black Vampire creature token with flying."
+    },
+    {
+      "name": "Master of Dark Rites",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 1,
+      "type": "Creature — Vampire Cleric",
+      "text": "{T}, Sacrifice another creature: Add {B}{B}{B}. Spend this mana only to cast Vampire, Cleric, and/or Demon spells."
     }
   ]
 }

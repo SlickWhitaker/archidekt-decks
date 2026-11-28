@@ -125,9 +125,9 @@
       "namesFile": "25645947.names.txt",
       "cardsFile": "25645947.cards.jsonl",
       "metaFile": "25645947.meta.json",
-      "fullBytes": 290337,
-      "analysisBytes": 28406,
-      "reductionPercent": 90.2
+      "fullBytes": 290661,
+      "analysisBytes": 28321,
+      "reductionPercent": 90.3
     },
     {
       "id": 25645985,
@@ -205,35 +205,6 @@
       "fullBytes": 265791,
       "analysisBytes": 27566,
       "reductionPercent": 89.6
-    },
-    {
-      "id": 25646098,
-      "name": "Teenage Mutant Token Turtles",
-      "format": 3,
-      "commander": [
-        "Leonardo, the Balance",
-        "Michelangelo, the Heart"
-      ],
-      "colorIdentity": [
-        "Black",
-        "Blue",
-        "Green",
-        "Red",
-        "White"
-      ],
-      "counts": {
-        "main": 98,
-        "commander": 2,
-        "maybeboard": 0,
-        "sideboard": 0,
-        "total": 100
-      },
-      "namesFile": "25646098.names.txt",
-      "cardsFile": "25646098.cards.jsonl",
-      "metaFile": "25646098.meta.json",
-      "fullBytes": 295842,
-      "analysisBytes": 30937,
-      "reductionPercent": 89.5
     },
     {
       "id": 25646416,
@@ -539,14 +510,15 @@
       "reductionPercent": 90.2
     },
     {
-      "id": 28737775,
-      "name": "Dog my Cat",
+      "id": 28799904,
+      "name": "Jace, Multiverse Reforged",
       "format": 3,
       "commander": [
-        "Rin and Seri, Inseparable"
+        "Jace, Multiverse Architect"
       ],
       "colorIdentity": [
-        "Green",
+        "Black",
+        "Blue",
         "Red",
         "White"
       ],
@@ -557,12 +529,12 @@
         "sideboard": 0,
         "total": 100
       },
-      "namesFile": "28737775.names.txt",
-      "cardsFile": "28737775.cards.jsonl",
-      "metaFile": "28737775.meta.json",
-      "fullBytes": 289805,
-      "analysisBytes": 29706,
-      "reductionPercent": 89.7
+      "namesFile": "28799904.names.txt",
+      "cardsFile": "28799904.cards.jsonl",
+      "metaFile": "28799904.meta.json",
+      "fullBytes": 287906,
+      "analysisBytes": 30166,
+      "reductionPercent": 89.5
     }
   ]
 }

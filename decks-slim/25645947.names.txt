@@ -5,7 +5,6 @@ Urza's Incubator
 Anguished Unmaking
 Anointed Procession
 Arcane Signet
-Archivist of Oghma
 Arid Mesa
 Black Market Connections
 Blood Artist
@@ -24,7 +23,6 @@ Command Tower
 Cordial Vampire
 Cruel Celebrant
 Damn
-Delney, Streetwise Lookout
 Demonic Tutor
 Dragonskull Summit
 Elenda, the Dusk Rose
@@ -41,7 +39,6 @@ Marsh Flats
 Minas Tirith
 Mondrak, Glory Dominus
 Necropotence
-Ocelot Pride
 Path of Ancestry
 Path to Exile
 Phyrexian Altar
@@ -89,5 +86,8 @@ Bontu's Monument
 Deadly Rollick
 Bleachbone Verge
 Tainted Field
-Lightning Bolt
 Shattered Sanctum
+Indulgent Aristocrat
+Legion Lieutenant
+Bloodline Keeper // Lord of Lineage
+Master of Dark Rites
