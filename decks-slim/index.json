@@ -125,7 +125,7 @@
       "namesFile": "25645947.names.txt",
       "cardsFile": "25645947.cards.jsonl",
       "metaFile": "25645947.meta.json",
-      "fullBytes": 290679,
+      "fullBytes": 290680,
       "analysisBytes": 28321,
       "reductionPercent": 90.3
     },
@@ -532,9 +532,34 @@
       "namesFile": "28799904.names.txt",
       "cardsFile": "28799904.cards.jsonl",
       "metaFile": "28799904.meta.json",
-      "fullBytes": 287921,
+      "fullBytes": 287922,
       "analysisBytes": 30166,
       "reductionPercent": 89.5
+    },
+    {
+      "id": 28808229,
+      "name": "Woowoo Lulu",
+      "format": 3,
+      "commander": [
+        "Lulu, Loyal Hollyphant",
+        "Far Traveler"
+      ],
+      "colorIdentity": [
+        "White"
+      ],
+      "counts": {
+        "main": 98,
+        "commander": 2,
+        "maybeboard": 0,
+        "sideboard": 0,
+        "total": 100
+      },
+      "namesFile": "28808229.names.txt",
+      "cardsFile": "28808229.cards.jsonl",
+      "metaFile": "28808229.meta.json",
+      "fullBytes": 245579,
+      "analysisBytes": 24421,
+      "reductionPercent": 90.1
     }
   ]
 }
