@@ -560,6 +560,32 @@
       "fullBytes": 245579,
       "analysisBytes": 24421,
       "reductionPercent": 90.1
+    },
+    {
+      "id": 28823306,
+      "name": "Xira, Queen Bee",
+      "format": 3,
+      "commander": [
+        "Xira, the Golden Sting"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Green",
+        "Red"
+      ],
+      "counts": {
+        "main": 99,
+        "commander": 1,
+        "maybeboard": 0,
+        "sideboard": 0,
+        "total": 100
+      },
+      "namesFile": "28823306.names.txt",
+      "cardsFile": "28823306.cards.jsonl",
+      "metaFile": "28823306.meta.json",
+      "fullBytes": 285474,
+      "analysisBytes": 27629,
+      "reductionPercent": 90.3
     }
   ]
 }
