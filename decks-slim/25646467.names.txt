@@ -14,7 +14,6 @@ Chaos Warp
 Conspicuous Snoop
 Deflecting Swat
 Den of the Bugbear
-Fury
 Gamble
 Gemstone Caverns
 Goblin Chieftain
@@ -27,7 +26,6 @@ Goblin Ringleader
 Goblin Sharpshooter
 Goblin Trashmaster
 Goblin Warchief
-Heat Shimmer
 Illusionist's Bracers
 Impact Tremors
 Imperial Recruiter
@@ -76,3 +74,5 @@ Brightstone Ritual
 Sting, the Glinting Dagger
 Hexing Squelcher
 Thrill of Possibility
+Krenko, Tin Street Kingpin
+Hobgoblin Bandit Lord

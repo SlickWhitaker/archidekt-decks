@@ -37,7 +37,6 @@ Mayhem Devil
 Mountain
 Necropotence
 Ob Nixilis, Captive Kingpin
-Obosh, the Preypiercer
 Opposition Agent
 Orcish Bowmasters
 Prismatic Vista
@@ -84,4 +83,6 @@ Dark Ritual
 Toxic Deluge
 Twinflame
 Dualcaster Mage
-The Red Terror
+Rakdos Signet
+Mogis, God of Slaughter
+Turbulent Crater

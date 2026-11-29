@@ -8,11 +8,9 @@ Bandit's Talent
 Boggart Trawler // Boggart Bog
 Bojuka Bog
 Bottomless Pit
-Chthonian Nightmare
 Containment Construct
 Court of Ambition
 Crypt Ghast
-Curtains' Call
 Dark Ritual
 Dauthi Voidwalker
 Defile
@@ -21,11 +19,9 @@ Elderfang Disciple
 Entropic Battlecruiser
 Feed the Swarm
 Fell the Profane // Fell Mire
-Geier Reach Sanitarium
 Go for the Throat
 Hecteyes
 Infernal Grasp
-Languish
 Let's Play a Game
 Liliana of the Veil
 Liliana's Caress
@@ -69,6 +65,11 @@ Tinybones, Trinket Thief
 Jet Medallion
 Tergrid, God of Fright // Tergrid's Lantern
 Dark Deal
-Commander's Sphere
 Thought Vessel
 Bloodchief Ascension
+Vicious Rumors
+Virus Beetle
+Burglar Rat
+Sangromancer
+Reliquary Tower
+Nykthos, Shrine to Nyx

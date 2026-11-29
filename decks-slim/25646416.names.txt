@@ -10,7 +10,6 @@ Arid Mesa
 Bala Ged Recovery // Bala Ged Sanctuary
 Birds of Paradise
 Bloodstained Mire
-Bloom Tender
 Boseiju, Who Endures
 Castle Garenbrig
 Cavern of Souls
@@ -25,7 +24,6 @@ Delighted Halfling
 Eldritch Evolution
 Elvish Mystic
 Eternal Witness
-Fauna Shaman
 Finale of Devastation
 Fire-Lit Thicket
 Forest
@@ -42,7 +40,6 @@ Llanowar Elves
 Misty Rainforest
 Mountain
 Natural Order
-Nykthos, Shrine to Nyx
 Old Gnawbone
 Orcish Lumberjack
 Prismatic Vista
@@ -55,7 +52,6 @@ Selvala, Heart of the Wilds
 Sol Ring
 Spire Garden
 Stomping Ground
-Strip Mine
 Sylvan Library
 Terror of the Peaks
 The Great Henge
@@ -65,12 +61,10 @@ Three Visits
 Vandalblast
 Veil of Summer
 Verdant Catacombs
-Wasteland
 Windswept Heath
 Wooded Foothills
 Worldly Tutor
 Yavimaya, Cradle of Growth
-Zealous Conscripts
 Beast Within
 Liquimetal Torque
 Kogla, the Titan Ape
@@ -91,4 +85,10 @@ Nature's Claim
 Gearbane Orangutan
 Simian Simulacrum
 Staff of Domination
-Coercive Portal
+Kogla and Yidaro
+Nature's Lore
+Inspiring Call
+Cultivate
+Rogue's Passage
+Game Trail
+Kessig Wolf Run

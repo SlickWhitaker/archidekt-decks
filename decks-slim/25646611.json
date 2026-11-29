@@ -493,7 +493,7 @@
     },
     {
       "name": "Mountain",
-      "quantity": 8,
+      "quantity": 7,
       "board": "main",
       "colors": [],
       "colorIdentity": [
@@ -532,22 +532,6 @@
       "manaValue": 4,
       "type": "Legendary Creature — Demon",
       "text": "Flying, trample\nWhenever one or more opponents each lose exactly 1 life, put a +1/+1 counter on Ob Nixilis. Exile the top card of your library. Until your next end step, you may play that card."
-    },
-    {
-      "name": "Obosh, the Preypiercer",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Red",
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black",
-        "Red"
-      ],
-      "manaValue": 5,
-      "type": "Legendary Creature — Horror Hellion",
-      "text": "Companion — Your starting deck contains only cards with odd mana values and land cards. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)\nIf a source you control with an odd mana value would deal damage to a permanent or player, it deals double that damage to that permanent or player instead."
     },
     {
       "name": "Opposition Agent",
@@ -1163,18 +1147,46 @@
       "text": "Flash\nWhen this creature enters, copy target instant or sorcery spell. You may choose new targets for the copy."
     },
     {
-      "name": "The Red Terror",
+      "name": "Rakdos Signet",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Red"
+      ],
+      "manaValue": 2,
+      "type": "Artifact",
+      "text": "{1}, {T}: Add {B}{R}."
+    },
+    {
+      "name": "Mogis, God of Slaughter",
       "quantity": 1,
       "board": "main",
       "colors": [
-        "Red"
+        "Red",
+        "Black"
       ],
       "colorIdentity": [
+        "Black",
         "Red"
       ],
       "manaValue": 4,
-      "type": "Legendary Creature — Tyranid",
-      "text": "Advanced Species — Whenever a red source you control deals damage to one or more permanents and/or players, put a +1/+1 counter on The Red Terror."
+      "type": "Legendary Creature Enchantment — God",
+      "text": "Indestructible\nAs long as your devotion to black and red is less than seven, Mogis isn't a creature.\nAt the beginning of each opponent's upkeep, Mogis deals 2 damage to that player unless they sacrifice a creature of their choice."
+    },
+    {
+      "name": "Turbulent Crater",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Red"
+      ],
+      "manaValue": 0,
+      "type": "Land — Swamp Mountain",
+      "text": "({T}: Add {B} or {R}.)\nThis land enters tapped unless your opponents control eight or more lands."
     }
   ]
 }

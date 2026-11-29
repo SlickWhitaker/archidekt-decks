@@ -221,20 +221,6 @@
       "text": "If you control two or more other lands, this land enters tapped.\n{T}: Add {R}.\n{3}{R}: Until end of turn, this land becomes a 3/2 red Goblin creature with \"Whenever this creature attacks, create a 1/1 red Goblin creature token that's tapped and attacking.\" It's still a land."
     },
     {
-      "name": "Fury",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Red"
-      ],
-      "colorIdentity": [
-        "Red"
-      ],
-      "manaValue": 5,
-      "type": "Creature — Elemental Incarnation",
-      "text": "Double strike\nWhen this creature enters, it deals 4 damage divided as you choose among any number of target creatures and/or planeswalkers.\nEvoke—Exile a red card from your hand."
-    },
-    {
       "name": "Gamble",
       "quantity": 1,
       "board": "main",
@@ -397,20 +383,6 @@
       "manaValue": 3,
       "type": "Creature — Goblin Warrior",
       "text": "Goblin spells you cast cost {1} less to cast.\nGoblins you control have haste."
-    },
-    {
-      "name": "Heat Shimmer",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Red"
-      ],
-      "colorIdentity": [
-        "Red"
-      ],
-      "manaValue": 3,
-      "type": "Sorcery",
-      "text": "Create a token that's a copy of target creature, except it has haste and \"At the beginning of the end step, exile this token.\""
     },
     {
       "name": "Illusionist's Bracers",
@@ -1021,6 +993,34 @@
       "manaValue": 2,
       "type": "Instant",
       "text": "As an additional cost to cast this spell, discard a card.\nDraw two cards."
+    },
+    {
+      "name": "Krenko, Tin Street Kingpin",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 3,
+      "type": "Legendary Creature — Goblin",
+      "text": "Whenever Krenko attacks, put a +1/+1 counter on it, then create a number of 1/1 red Goblin creature tokens equal to Krenko's power."
+    },
+    {
+      "name": "Hobgoblin Bandit Lord",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 3,
+      "type": "Creature — Goblin Rogue",
+      "text": "Other Goblins you control get +1/+1.\n{R}, {T}: This creature deals damage equal to the number of Goblins that entered the battlefield under your control this turn to any target."
     }
   ]
 }
