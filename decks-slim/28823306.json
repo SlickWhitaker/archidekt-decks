@@ -71,20 +71,6 @@
       "text": "Destroy target permanent an opponent controls. Its controller may search their library for a basic land card, put it onto the battlefield, then shuffle."
     },
     {
-      "name": "Avenger of Zendikar",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Green"
-      ],
-      "colorIdentity": [
-        "Green"
-      ],
-      "manaValue": 7,
-      "type": "Creature — Elemental",
-      "text": "When this creature enters, create a 0/1 green Plant creature token for each land you control.\nLandfall — Whenever a land you control enters, you may put a +1/+1 counter on each Plant creature you control."
-    },
-    {
       "name": "Bastion of Remembrance",
       "quantity": 1,
       "board": "main",
@@ -110,20 +96,6 @@
       "manaValue": 0,
       "type": "Land — Swamp Forest",
       "text": "({T}: Add {B} or {G}.)"
-    },
-    {
-      "name": "Beast Whisperer",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Green"
-      ],
-      "colorIdentity": [
-        "Green"
-      ],
-      "manaValue": 4,
-      "type": "Creature — Elf Druid",
-      "text": "Whenever you cast a creature spell, draw a card."
     },
     {
       "name": "Beast Within",
@@ -191,20 +163,6 @@
       "manaValue": 0,
       "type": "Land",
       "text": "This land enters tapped.\nWhen this land enters, exile target player's graveyard.\n{T}: Add {B}."
-    },
-    {
-      "name": "Carrion Feeder",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 1,
-      "type": "Creature — Zombie",
-      "text": "This creature can't block.\nSacrifice a creature: Put a +1/+1 counter on this creature."
     },
     {
       "name": "Chatterfang, Squirrel General",
@@ -284,20 +242,6 @@
       "manaValue": 3,
       "type": "Enchantment",
       "text": "At the beginning of your upkeep, you may mill two cards. (You may put the top two cards of your library into your graveyard.)\nWhenever one or more creature cards are put into your graveyard from anywhere during your turn, create a 1/1 green Insect creature token. This ability triggers only once each turn."
-    },
-    {
-      "name": "Crawling Sensation",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Green"
-      ],
-      "colorIdentity": [
-        "Green"
-      ],
-      "manaValue": 3,
-      "type": "Enchantment",
-      "text": "At the beginning of your upkeep, you may mill two cards. (You may put the top two cards of your library into your graveyard.)\nWhenever one or more land cards are put into your graveyard from anywhere for the first time each turn, create a 1/1 green Insect creature token."
     },
     {
       "name": "Cryptolith Rite",
@@ -394,16 +338,6 @@
       "manaValue": 3,
       "type": "Creature — Human Shaman",
       "text": "When this creature enters, you may return target card from your graveyard to your hand."
-    },
-    {
-      "name": "Evolving Wilds",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [],
-      "manaValue": 0,
-      "type": "Land",
-      "text": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle."
     },
     {
       "name": "Farseek",
@@ -598,20 +532,6 @@
       "text": "{T}: Add {C}.\n{X}{R}{G}, {T}: Target creature gets +X/+0 and gains trample until end of turn."
     },
     {
-      "name": "Killer Bees",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Green"
-      ],
-      "colorIdentity": [
-        "Green"
-      ],
-      "manaValue": 3,
-      "type": "Creature — Insect",
-      "text": "Flying\n{G}: This creature gets +1/+1 until end of turn."
-    },
-    {
       "name": "Lightning Greaves",
       "quantity": 1,
       "board": "main",
@@ -733,20 +653,6 @@
       "text": "If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead."
     },
     {
-      "name": "Pashalik Mons",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Red"
-      ],
-      "colorIdentity": [
-        "Red"
-      ],
-      "manaValue": 3,
-      "type": "Legendary Creature — Goblin Warrior",
-      "text": "Whenever Pashalik Mons or another Goblin you control dies, Pashalik Mons deals 1 damage to any target.\n{3}{R}, Sacrifice a Goblin: Create two 1/1 red Goblin creature tokens."
-    },
-    {
       "name": "Pest Infestation",
       "quantity": 1,
       "board": "main",
@@ -773,20 +679,6 @@
       "manaValue": 4,
       "type": "Creature — Human Pirate",
       "text": "Whenever another creature you control dies, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")"
-    },
-    {
-      "name": "Plague of Vermin",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 7,
-      "type": "Sorcery",
-      "text": "Starting with you, each player may pay any amount of life. Repeat this process until no one pays life. Each player creates a 1/1 black Rat creature token for each 1 life they paid this way."
     },
     {
       "name": "Plumb the Forbidden",
@@ -1123,20 +1015,6 @@
       "text": "({T}: Add {B} or {G}.)\nThis land enters tapped unless you control two or more basic lands."
     },
     {
-      "name": "Village Rites",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 1,
-      "type": "Instant",
-      "text": "As an additional cost to cast this spell, sacrifice a creature.\nDraw two cards."
-    },
-    {
       "name": "Viscera Seer",
       "quantity": 1,
       "board": "main",
@@ -1250,6 +1128,128 @@
       "manaValue": 4,
       "type": "Legendary Creature — Assassin Insect",
       "text": "Flying, haste\nWhenever Xira attacks, put an egg counter on another target creature without an egg counter on it. When that creature dies, if it has an egg counter on it, draw a card and create a 1/1 black Insect creature token with flying."
+    },
+    {
+      "name": "Warren Soultrader",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 3,
+      "type": "Creature — Wizard Goblin Zombie",
+      "text": "Pay 1 life, Sacrifice another creature: Create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")"
+    },
+    {
+      "name": "Goblin Bombardment",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 2,
+      "type": "Enchantment",
+      "text": "Sacrifice a creature: This enchantment deals 1 damage to any target."
+    },
+    {
+      "name": "Killer Bees",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 3,
+      "type": "Creature — Insect",
+      "text": "Flying\n{G}: This creature gets +1/+1 until end of turn."
+    },
+    {
+      "name": "Chitterspitter",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 3,
+      "type": "Artifact",
+      "text": "At the beginning of your upkeep, you may sacrifice a token. If you do, put an acorn counter on this artifact.\nSquirrels you control get +1/+1 for each acorn counter on this artifact.\n{G}, {T}: Create a 1/1 green Squirrel creature token."
+    },
+    {
+      "name": "Pashalik Mons",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 3,
+      "type": "Legendary Creature — Goblin Warrior",
+      "text": "Whenever Pashalik Mons or another Goblin you control dies, Pashalik Mons deals 1 damage to any target.\n{3}{R}, Sacrifice a Goblin: Create two 1/1 red Goblin creature tokens."
+    },
+    {
+      "name": "Veil of Summer",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 1,
+      "type": "Instant",
+      "text": "Draw a card if an opponent has cast a blue or black spell this turn. Spells you control can't be countered this turn. You and permanents you control gain hexproof from blue and from black until end of turn. (You and they can't be the targets of blue or black spells or abilities your opponents control.)"
+    },
+    {
+      "name": "Beast Whisperer",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 4,
+      "type": "Creature — Elf Druid",
+      "text": "Whenever you cast a creature spell, draw a card."
+    },
+    {
+      "name": "Avenger of Zendikar",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 7,
+      "type": "Creature — Elemental",
+      "text": "When this creature enters, create a 0/1 green Plant creature token for each land you control.\nLandfall — Whenever a land you control enters, you may put a +1/+1 counter on each Plant creature you control."
+    },
+    {
+      "name": "Verdant Catacombs",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Forest card, put it onto the battlefield, then shuffle."
     }
   ]
 }
