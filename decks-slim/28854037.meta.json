@@ -1,0 +1,20 @@
+{
+  "id": 28854037,
+  "name": "Queen Marchesa",
+  "format": 3,
+  "commander": [
+    "Queen Marchesa"
+  ],
+  "colorIdentity": [
+    "Black",
+    "Red",
+    "White"
+  ],
+  "counts": {
+    "main": 99,
+    "commander": 1,
+    "maybeboard": 0,
+    "sideboard": 0,
+    "total": 100
+  }
+}

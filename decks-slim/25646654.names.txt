@@ -1,3 +1,8 @@
+Bident of Thassa
+Jeska's Will
+Fierce Guardianship
+Flooded Strand
+Ojer Taq, Deepest Foundation // Temple of Civilization
 Adarkar Wastes
 Aether Channeler
 Agate Instigator
@@ -15,7 +20,6 @@ Command Tower
 Curiosity Crafter
 Elspeth, Sun's Champion
 Esior, Wardwing Familiar
-Evolving Wilds
 Exotic Orchard
 Fellwar Stone
 Ferrous Lake
@@ -27,7 +31,6 @@ Izzet Signet
 Jacked Rabbit
 Kindred Discovery
 Ledger Shredder
-Martial Coup
 Migratory Route
 Mind Stone
 Murmuration
@@ -56,7 +59,6 @@ Skyclave Apparition
 Skycloud Expanse
 Sol Ring
 Steam Vents
-Storm of Souls
 Sulfur Falls
 Sunscorched Divide
 Swords to Plowshares
@@ -64,7 +66,6 @@ Terramorphic Expanse
 Tetsuko Umezawa, Fugitive
 Thriving Heath
 Thriving Isle
-Time Wipe
 Unbreakable Formation
 Valley Floodcaller
 Warren Warleader
@@ -72,7 +73,6 @@ Zinnia, Valley's Voice
 Welcoming Vampire
 Swan Song
 Esper Sentinel
-Fiend Hunter
 Academy Manufactor
 Cathars' Crusade
 Mondrak, Glory Dominus

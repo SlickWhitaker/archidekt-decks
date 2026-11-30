@@ -1,0 +1,20 @@
+{
+  "id": 28853794,
+  "name": "Baylen Bunny",
+  "format": 3,
+  "commander": [
+    "Baylen, the Haymaker"
+  ],
+  "colorIdentity": [
+    "Green",
+    "Red",
+    "White"
+  ],
+  "counts": {
+    "main": 99,
+    "commander": 1,
+    "maybeboard": 0,
+    "sideboard": 0,
+    "total": 100
+  }
+}

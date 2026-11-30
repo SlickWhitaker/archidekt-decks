@@ -1,0 +1,19 @@
+{
+  "id": 28852914,
+  "name": "Arabella, Porcelain Creeper",
+  "format": 3,
+  "commander": [
+    "Arabella, Abandoned Doll"
+  ],
+  "colorIdentity": [
+    "Red",
+    "White"
+  ],
+  "counts": {
+    "main": 99,
+    "commander": 1,
+    "maybeboard": 0,
+    "sideboard": 0,
+    "total": 100
+  }
+}

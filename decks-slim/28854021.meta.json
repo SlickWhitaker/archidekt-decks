@@ -1,0 +1,20 @@
+{
+  "id": 28854021,
+  "name": "Mr. House Always Wins",
+  "format": 3,
+  "commander": [
+    "Mr. House, President and CEO"
+  ],
+  "colorIdentity": [
+    "Black",
+    "Red",
+    "White"
+  ],
+  "counts": {
+    "main": 99,
+    "commander": 1,
+    "maybeboard": 0,
+    "sideboard": 0,
+    "total": 100
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": 28852937,
+  "name": "Vivi",
+  "format": 3,
+  "commander": [
+    "Vivi Ornitier"
+  ],
+  "colorIdentity": [
+    "Blue",
+    "Red"
+  ],
+  "counts": {
+    "main": 99,
+    "commander": 1,
+    "maybeboard": 0,
+    "sideboard": 0,
+    "total": 100
+  }
+}

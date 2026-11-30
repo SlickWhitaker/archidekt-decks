@@ -403,9 +403,9 @@
       "namesFile": "25646654.names.txt",
       "cardsFile": "25646654.cards.jsonl",
       "metaFile": "25646654.meta.json",
-      "fullBytes": 293798,
-      "analysisBytes": 28612,
-      "reductionPercent": 90.3
+      "fullBytes": 295275,
+      "analysisBytes": 29205,
+      "reductionPercent": 90.1
     },
     {
       "id": 25764763,
@@ -585,6 +585,214 @@
       "metaFile": "28823306.meta.json",
       "fullBytes": 286470,
       "analysisBytes": 27787,
+      "reductionPercent": 90.3
+    },
+    {
+      "id": 28851479,
+      "name": "Rin & Seri",
+      "format": 3,
+      "commander": [
+        "Rin and Seri, Inseparable"
+      ],
+      "colorIdentity": [
+        "Green",
+        "Red",
+        "White"
+      ],
+      "counts": {
+        "main": 99,
+        "commander": 1,
+        "maybeboard": 0,
+        "sideboard": 0,
+        "total": 100
+      },
+      "namesFile": "28851479.names.txt",
+      "cardsFile": "28851479.cards.jsonl",
+      "metaFile": "28851479.meta.json",
+      "fullBytes": 297825,
+      "analysisBytes": 30288,
+      "reductionPercent": 89.8
+    },
+    {
+      "id": 28852914,
+      "name": "Arabella, Porcelain Creeper",
+      "format": 3,
+      "commander": [
+        "Arabella, Abandoned Doll"
+      ],
+      "colorIdentity": [
+        "Red",
+        "White"
+      ],
+      "counts": {
+        "main": 99,
+        "commander": 1,
+        "maybeboard": 0,
+        "sideboard": 0,
+        "total": 100
+      },
+      "namesFile": "28852914.names.txt",
+      "cardsFile": "28852914.cards.jsonl",
+      "metaFile": "28852914.meta.json",
+      "fullBytes": 282091,
+      "analysisBytes": 29942,
+      "reductionPercent": 89.4
+    },
+    {
+      "id": 28852937,
+      "name": "Vivi",
+      "format": 3,
+      "commander": [
+        "Vivi Ornitier"
+      ],
+      "colorIdentity": [
+        "Blue",
+        "Red"
+      ],
+      "counts": {
+        "main": 99,
+        "commander": 1,
+        "maybeboard": 0,
+        "sideboard": 0,
+        "total": 100
+      },
+      "namesFile": "28852937.names.txt",
+      "cardsFile": "28852937.cards.jsonl",
+      "metaFile": "28852937.meta.json",
+      "fullBytes": 313991,
+      "analysisBytes": 30379,
+      "reductionPercent": 90.3
+    },
+    {
+      "id": 28852984,
+      "name": "Sisay",
+      "format": 3,
+      "commander": [
+        "Sisay, Weatherlight Captain"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Blue",
+        "Green",
+        "Red",
+        "White"
+      ],
+      "counts": {
+        "main": 99,
+        "commander": 1,
+        "maybeboard": 0,
+        "sideboard": 0,
+        "total": 100
+      },
+      "namesFile": "28852984.names.txt",
+      "cardsFile": "28852984.cards.jsonl",
+      "metaFile": "28852984.meta.json",
+      "fullBytes": 312487,
+      "analysisBytes": 32583,
+      "reductionPercent": 89.6
+    },
+    {
+      "id": 28853794,
+      "name": "Baylen Bunny",
+      "format": 3,
+      "commander": [
+        "Baylen, the Haymaker"
+      ],
+      "colorIdentity": [
+        "Green",
+        "Red",
+        "White"
+      ],
+      "counts": {
+        "main": 99,
+        "commander": 1,
+        "maybeboard": 0,
+        "sideboard": 0,
+        "total": 100
+      },
+      "namesFile": "28853794.names.txt",
+      "cardsFile": "28853794.cards.jsonl",
+      "metaFile": "28853794.meta.json",
+      "fullBytes": 296920,
+      "analysisBytes": 30020,
+      "reductionPercent": 89.9
+    },
+    {
+      "id": 28853850,
+      "name": "Helga goes Turbo",
+      "format": 3,
+      "commander": [
+        "Helga, Skittish Seer"
+      ],
+      "colorIdentity": [
+        "Blue",
+        "Green",
+        "White"
+      ],
+      "counts": {
+        "main": 99,
+        "commander": 1,
+        "maybeboard": 0,
+        "sideboard": 0,
+        "total": 100
+      },
+      "namesFile": "28853850.names.txt",
+      "cardsFile": "28853850.cards.jsonl",
+      "metaFile": "28853850.meta.json",
+      "fullBytes": 301237,
+      "analysisBytes": 29307,
+      "reductionPercent": 90.3
+    },
+    {
+      "id": 28854021,
+      "name": "Mr. House Always Wins",
+      "format": 3,
+      "commander": [
+        "Mr. House, President and CEO"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Red",
+        "White"
+      ],
+      "counts": {
+        "main": 99,
+        "commander": 1,
+        "maybeboard": 0,
+        "sideboard": 0,
+        "total": 100
+      },
+      "namesFile": "28854021.names.txt",
+      "cardsFile": "28854021.cards.jsonl",
+      "metaFile": "28854021.meta.json",
+      "fullBytes": 308120,
+      "analysisBytes": 31696,
+      "reductionPercent": 89.7
+    },
+    {
+      "id": 28854037,
+      "name": "Queen Marchesa",
+      "format": 3,
+      "commander": [
+        "Queen Marchesa"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Red",
+        "White"
+      ],
+      "counts": {
+        "main": 99,
+        "commander": 1,
+        "maybeboard": 0,
+        "sideboard": 0,
+        "total": 100
+      },
+      "namesFile": "28854037.names.txt",
+      "cardsFile": "28854037.cards.jsonl",
+      "metaFile": "28854037.meta.json",
+      "fullBytes": 292845,
+      "analysisBytes": 28318,
       "reductionPercent": 90.3
     }
   ]
