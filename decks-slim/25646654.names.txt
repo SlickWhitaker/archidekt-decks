@@ -3,6 +3,8 @@ Jeska's Will
 Fierce Guardianship
 Flooded Strand
 Ojer Taq, Deepest Foundation // Temple of Civilization
+Elspeth, Storm Slayer
+Exalted Sunborn
 Adarkar Wastes
 Aether Channeler
 Agate Instigator
@@ -18,7 +20,6 @@ Clifftop Retreat
 Combat Celebrant
 Command Tower
 Curiosity Crafter
-Elspeth, Sun's Champion
 Esior, Wardwing Familiar
 Exotic Orchard
 Fellwar Stone
@@ -76,7 +77,6 @@ Esper Sentinel
 Academy Manufactor
 Cathars' Crusade
 Mondrak, Glory Dominus
-Gideon's Memorial
 Spirited Companion
 Purphoros, God of the Forge
 Panharmonicon
