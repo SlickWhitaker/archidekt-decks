@@ -10,7 +10,6 @@ Anointed Procession
 Arcane Signet
 Arid Mesa
 Attempted Murder
-Badlands
 Blood Crypt
 Bloodstained Mire
 Brazen Dwarf
@@ -52,13 +51,10 @@ Marsh Flats
 Mirkwood Bats
 Mondrak, Glory Dominus
 Mountain
-Mox Diamond
-Mox Opal
 Myrkul's Edict
 Orcish Bowmasters
 Path to Exile
 Plains
-Plateau
 Polluted Delta
 Professional Face-Breaker
 Ragavan, Nimble Pilferer
@@ -70,7 +66,6 @@ Roaming Throne
 Sacred Foundry
 Savai Triome
 Scalding Tarn
-Scrubland
 Smothering Tithe
 Sol Ring
 Spectator Seating
@@ -89,10 +84,15 @@ Vault of Champions
 Verdant Catacombs
 Vexing Puzzlebox
 Wand of Wonder
-Wheel of Fortune
 Windswept Heath
 Wooded Foothills
 Wyll, Blade of Frontiers
 Wyll's Reversal
 Xorn
 Mr. House, President and CEO
+Battlefield Forge
+Sulfurous Springs
+Talisman of Conviction
+Caves of Koilos
+Talisman of Hierarchy
+Unexpected Windfall

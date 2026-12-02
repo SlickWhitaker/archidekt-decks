@@ -39,7 +39,6 @@ Misdirection
 Mist-Syndicate Naga
 Moon-Circuit Hacker
 Morphic Pool
-Mothdust Changeling
 Muddle the Mixture
 Mystic Remora
 Mystic Sanctuary
@@ -89,6 +88,7 @@ Yuriko, the Tiger's Shadow
 River of Tears
 Takenuma, Abandoned Mire
 Cursed Totem
+Gudul Lurker
 Mana Vault
 Personal Tutor
 Underground Sea

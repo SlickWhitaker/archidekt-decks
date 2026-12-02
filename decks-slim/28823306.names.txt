@@ -1,3 +1,8 @@
+Windswept Heath
+Marsh Flats
+Wooded Foothills
+Bloodstained Mire
+Taiga
 Abrupt Decay
 Arcane Signet
 Ashnod's Altar
@@ -11,7 +16,6 @@ Blood Crypt
 Bojuka Bog
 Chatterfang, Squirrel General
 Chaos Warp
-Cinder Glade
 Command Tower
 Cragcrown Pathway // Timbercrown Pathway
 Crawling Infestation
@@ -56,7 +60,6 @@ Rootbound Crag
 Sakura-Tribe Elder
 Scute Swarm
 Skullclamp
-Smoldering Marsh
 Sol Ring
 Spire Garden
 Stomping Ground
@@ -72,13 +75,11 @@ Three Visits
 Tireless Provisioner
 Toski, Bearer of Secrets
 Undergrowth Stadium
-Vernal Fen
 Viscera Seer
 Wild Growth
 Wood Elves
 Woodland Cemetery
 Yawgmoth, Thran Physician
-Ziatora's Proving Ground
 Zulaport Cutthroat
 Xira, the Golden Sting
 Warren Soultrader

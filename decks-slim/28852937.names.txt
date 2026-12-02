@@ -10,7 +10,6 @@ Brainstorm
 Chain of Vapor
 Chrome Mox
 City of Brass
-City of Traitors
 Command Tower
 Curiosity
 Cyclonic Rift
@@ -31,17 +30,14 @@ Gamble
 Gemstone Caverns
 Gifts Ungiven
 Gitaxian Probe
-Grim Monolith
 Gut Shot
 Harmonic Prodigy
 Hullbreaker Horror
 Imperial Recruiter
-Intuition
 Island
 Isochron Scepter
 Jeska's Will
 Jeweled Amulet
-Lion's Eye Diamond
 Lotus Petal
 Mana Confluence
 Mana Vault
@@ -52,8 +48,6 @@ Mistrise Village
 Misty Rainforest
 Mountain
 Mox Amber
-Mox Diamond
-Mox Opal
 Mystic Remora
 Mystical Tutor
 Niv-Mizzet, Visionary
@@ -86,15 +80,21 @@ Talisman of Creativity
 Tandem Lookout
 The One Ring
 Thundering Falls
-Timetwister
 Training Center
 Underworld Breach
 Valley Floodcaller
 Virtue of Courage // Embereth Blaze
-Volcanic Island
-Wheel of Fortune
 Wild Ride
 Will of the Jeskai
 Windfall
 Wooded Foothills
 Vivi Ornitier
+Echo of Eons
+Spirebluff Canal
+Everflowing Chalice
+Solve the Equation
+Reforge the Soul
+Desperate Ritual
+Mind Stone
+Izzet Signet
+Sulfur Falls

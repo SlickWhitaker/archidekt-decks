@@ -19,6 +19,59 @@
   },
   "cards": [
     {
+      "name": "Windswept Heath",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Plains card, put it onto the battlefield, then shuffle."
+    },
+    {
+      "name": "Marsh Flats",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Swamp card, put it onto the battlefield, then shuffle."
+    },
+    {
+      "name": "Wooded Foothills",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Forest card, put it onto the battlefield, then shuffle."
+    },
+    {
+      "name": "Bloodstained Mire",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Mountain card, put it onto the battlefield, then shuffle."
+    },
+    {
+      "name": "Taiga",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [
+        "Red",
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land — Mountain Forest",
+      "text": "({T}: Add {R} or {G}.)"
+    },
+    {
       "name": "Abrupt Decay",
       "quantity": 1,
       "board": "main",
@@ -194,19 +247,6 @@
       "text": "The owner of target permanent shuffles it into their library, then reveals the top card of their library. If it's a permanent card, they put it onto the battlefield."
     },
     {
-      "name": "Cinder Glade",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [
-        "Red",
-        "Green"
-      ],
-      "manaValue": 0,
-      "type": "Land — Mountain Forest",
-      "text": "({T}: Add {R} or {G}.)\nThis land enters tapped unless you control two or more basic lands."
-    },
-    {
       "name": "Command Tower",
       "quantity": 1,
       "board": "main",
@@ -355,7 +395,7 @@
     },
     {
       "name": "Forest",
-      "quantity": 9,
+      "quantity": 8,
       "board": "main",
       "colors": [],
       "colorIdentity": [
@@ -799,19 +839,6 @@
       "text": "Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}"
     },
     {
-      "name": "Smoldering Marsh",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [
-        "Black",
-        "Red"
-      ],
-      "manaValue": 0,
-      "type": "Land — Swamp Mountain",
-      "text": "({T}: Add {B} or {R}.)\nThis land enters tapped unless you control two or more basic lands."
-    },
-    {
       "name": "Sol Ring",
       "quantity": 1,
       "board": "main",
@@ -1002,19 +1029,6 @@
       "text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {B} or {G}."
     },
     {
-      "name": "Vernal Fen",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [
-        "Black",
-        "Green"
-      ],
-      "manaValue": 0,
-      "type": "Land — Swamp Forest",
-      "text": "({T}: Add {B} or {G}.)\nThis land enters tapped unless you control two or more basic lands."
-    },
-    {
       "name": "Viscera Seer",
       "quantity": 1,
       "board": "main",
@@ -1082,20 +1096,6 @@
       "manaValue": 4,
       "type": "Legendary Creature — Human Cleric",
       "text": "Protection from Humans\nPay 1 life, Sacrifice another creature: Put a -1/-1 counter on up to one target creature and draw a card.\n{B}{B}, Discard a card: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)"
-    },
-    {
-      "name": "Ziatora's Proving Ground",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [
-        "Black",
-        "Red",
-        "Green"
-      ],
-      "manaValue": 0,
-      "type": "Land — Swamp Mountain Forest",
-      "text": "({T}: Add {B}, {R}, or {G}.)\nThis land enters tapped.\nCycling {3} ({3}, Discard this card: Draw a card.)"
     },
     {
       "name": "Zulaport Cutthroat",

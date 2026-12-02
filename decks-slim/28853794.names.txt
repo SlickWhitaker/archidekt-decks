@@ -14,14 +14,12 @@ Ojer Taq, Deepest Foundation // Temple of Civilization
 Parallel Lives
 Path to Exile
 Plains
-Plateau
 Rabble Rousing
 Rhys the Redeemed
 Rhythm of the Wild
 Rite of Harmony
 Rootbound Crag
 Sacred Foundry
-Savannah
 Scute Swarm
 Second Harvest
 Skullclamp
@@ -33,7 +31,6 @@ Springheart Nantuko
 Stomping Ground
 Sunpetal Grove
 Swords to Plowshares
-Taiga
 Temple Garden
 The Jolly Balloon Man
 Three Visits
@@ -93,3 +90,6 @@ Jacked Rabbit
 Jaheira, Friend of the Forest
 Baylen, the Haymaker
 Eladamri's Call
+Taiga
+Overgrown Farmland
+Sundown Pass

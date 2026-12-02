@@ -32,7 +32,6 @@ Aura Shards
 Coat of Arms
 Eladamri's Call
 Feline Sovereign
-Forest
 Jetmir's Garden
 Jinnie Fay, Jetmir's Second
 Keeper of Fables
@@ -50,7 +49,6 @@ Qasali Slingers
 Mirri, Weatherlight Duelist
 Mirror Entity
 Misty Rainforest
-Mountain
 Path of Ancestry
 Path to Exile
 Realmwalker
@@ -94,3 +92,6 @@ Kaheera, the Orphanguard
 Plains
 Clifftop Retreat
 Brushland
+Battlefield Forge
+Overgrown Farmland
+Canopy Vista

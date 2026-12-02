@@ -162,16 +162,6 @@
       "text": "Whenever this land becomes tapped, it deals 1 damage to you.\n{T}: Add one mana of any color."
     },
     {
-      "name": "City of Traitors",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [],
-      "manaValue": 0,
-      "type": "Land",
-      "text": "When you play another land, sacrifice this land.\n{T}: Add {C}{C}."
-    },
-    {
       "name": "Command Tower",
       "quantity": 1,
       "board": "main",
@@ -435,16 +425,6 @@
       "text": "({U/P} can be paid with either {U} or 2 life.)\nLook at target player's hand.\nDraw a card."
     },
     {
-      "name": "Grim Monolith",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [],
-      "manaValue": 2,
-      "type": "Artifact",
-      "text": "This artifact doesn't untap during your untap step.\n{T}: Add {C}{C}{C}.\n{4}: Untap this artifact."
-    },
-    {
       "name": "Gut Shot",
       "quantity": 1,
       "board": "main",
@@ -501,20 +481,6 @@
       "text": "When this creature enters, search your library for a creature card with power 2 or less, reveal it, put it into your hand, then shuffle."
     },
     {
-      "name": "Intuition",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Blue"
-      ],
-      "colorIdentity": [
-        "Blue"
-      ],
-      "manaValue": 3,
-      "type": "Instant",
-      "text": "Search your library for three cards and reveal them. Target opponent chooses one. Put that card into your hand and the rest into your graveyard. Then shuffle."
-    },
-    {
       "name": "Island",
       "quantity": 1,
       "board": "main",
@@ -559,16 +525,6 @@
       "manaValue": 0,
       "type": "Artifact",
       "text": "{1}, {T}: Put a charge counter on this artifact. Note the type of mana spent to pay this activation cost. Activate only if there are no charge counters on this artifact.\n{T}, Remove a charge counter from this artifact: Add one mana of this artifact's last noted type."
-    },
-    {
-      "name": "Lion's Eye Diamond",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [],
-      "manaValue": 0,
-      "type": "Artifact",
-      "text": "Discard your hand, Sacrifice this artifact: Add three mana of any one color. Activate only as an instant."
     },
     {
       "name": "Lotus Petal",
@@ -681,26 +637,6 @@
       "manaValue": 0,
       "type": "Legendary Artifact",
       "text": "{T}: Add one mana of any color among legendary creatures and planeswalkers you control."
-    },
-    {
-      "name": "Mox Diamond",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [],
-      "manaValue": 0,
-      "type": "Artifact",
-      "text": "If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add one mana of any color."
-    },
-    {
-      "name": "Mox Opal",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [],
-      "manaValue": 0,
-      "type": "Legendary Artifact",
-      "text": "Metalcraft — {T}: Add one mana of any color. Activate only if you control three or more artifacts."
     },
     {
       "name": "Mystic Remora",
@@ -1126,20 +1062,6 @@
       "text": "({T}: Add {U} or {R}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)"
     },
     {
-      "name": "Timetwister",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Blue"
-      ],
-      "colorIdentity": [
-        "Blue"
-      ],
-      "manaValue": 3,
-      "type": "Sorcery",
-      "text": "Each player shuffles their hand and graveyard into their library, then draws seven cards. (Then put Timetwister into its owner's graveyard.)"
-    },
-    {
       "name": "Training Center",
       "quantity": 1,
       "board": "main",
@@ -1193,33 +1115,6 @@
       "manaValue": 5,
       "type": "Enchantment",
       "text": "Virtue of Courage: Whenever a source you control deals noncombat damage to an opponent, you may exile that many cards from the top of your library. You may play those cards this turn. | Embereth Blaze: Embereth Blaze deals 2 damage to any target. (Then exile this card. You may cast the enchantment later from exile.)"
-    },
-    {
-      "name": "Volcanic Island",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [
-        "Blue",
-        "Red"
-      ],
-      "manaValue": 0,
-      "type": "Land — Island Mountain",
-      "text": "({T}: Add {U} or {R}.)"
-    },
-    {
-      "name": "Wheel of Fortune",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Red"
-      ],
-      "colorIdentity": [
-        "Red"
-      ],
-      "manaValue": 3,
-      "type": "Sorcery",
-      "text": "Each player discards their hand, then draws seven cards."
     },
     {
       "name": "Wild Ride",
@@ -1288,6 +1183,121 @@
       "manaValue": 3,
       "type": "Legendary Creature — Wizard",
       "text": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent."
+    },
+    {
+      "name": "Echo of Eons",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Blue"
+      ],
+      "colorIdentity": [
+        "Blue"
+      ],
+      "manaValue": 6,
+      "type": "Sorcery",
+      "text": "Each player shuffles their hand and graveyard into their library, then draws seven cards.\nFlashback {2}{U} (You may cast this card from your graveyard for its flashback cost. Then exile it.)"
+    },
+    {
+      "name": "Spirebluff Canal",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [
+        "Blue",
+        "Red"
+      ],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "This land enters tapped unless you control two or fewer other lands.\n{T}: Add {U} or {R}."
+    },
+    {
+      "name": "Everflowing Chalice",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Artifact",
+      "text": "Multikicker {2} (You may pay an additional {2} any number of times as you cast this spell.)\nThis artifact enters with a charge counter on it for each time it was kicked.\n{T}: Add {C} for each charge counter on this artifact."
+    },
+    {
+      "name": "Solve the Equation",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Blue"
+      ],
+      "colorIdentity": [
+        "Blue"
+      ],
+      "manaValue": 3,
+      "type": "Sorcery",
+      "text": "Search your library for an instant or sorcery card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "name": "Reforge the Soul",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 5,
+      "type": "Sorcery",
+      "text": "Each player discards their hand, then draws seven cards.\nMiracle {1}{R} (You may cast this card for its miracle cost when you draw it if it's the first card you drew this turn.)"
+    },
+    {
+      "name": "Desperate Ritual",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 2,
+      "type": "Instant — Arcane",
+      "text": "Add {R}{R}{R}.\nSplice onto Arcane {1}{R} (As you cast an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)"
+    },
+    {
+      "name": "Mind Stone",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 2,
+      "type": "Artifact",
+      "text": "{T}: Add {C}.\n{1}, {T}, Sacrifice this artifact: Draw a card."
+    },
+    {
+      "name": "Izzet Signet",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [
+        "Blue",
+        "Red"
+      ],
+      "manaValue": 2,
+      "type": "Artifact",
+      "text": "{1}, {T}: Add {U}{R}."
+    },
+    {
+      "name": "Sulfur Falls",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [
+        "Blue",
+        "Red"
+      ],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "This land enters tapped unless you control an Island or a Mountain.\n{T}: Add {U} or {R}."
     }
   ]
 }

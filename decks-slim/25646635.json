@@ -576,20 +576,6 @@
       "text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {U} or {B}."
     },
     {
-      "name": "Mothdust Changeling",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Blue"
-      ],
-      "colorIdentity": [
-        "Blue"
-      ],
-      "manaValue": 1,
-      "type": "Creature — Shapeshifter",
-      "text": "Changeling (This card is every creature type.)\nTap an untapped creature you control: This creature gains flying until end of turn."
-    },
-    {
       "name": "Muddle the Mixture",
       "quantity": 1,
       "board": "main",
@@ -1233,6 +1219,20 @@
       "manaValue": 2,
       "type": "Artifact",
       "text": "Activated abilities of creatures can't be activated."
+    },
+    {
+      "name": "Gudul Lurker",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Blue"
+      ],
+      "colorIdentity": [
+        "Blue"
+      ],
+      "manaValue": 1,
+      "type": "Creature — Salamander",
+      "text": "This creature can't be blocked.\nMegamorph {U} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its megamorph cost and put a +1/+1 counter on it.)"
     },
     {
       "name": "Mana Vault",

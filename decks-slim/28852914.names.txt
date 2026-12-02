@@ -35,7 +35,6 @@ Jacked Rabbit
 Jeska's Will
 Kher Keep
 Krenko, Tin Street Kingpin
-Land Tax
 Lightning Greaves
 Loyal Apprentice
 Maze of Ith
@@ -51,7 +50,6 @@ Ojer Taq, Deepest Foundation // Temple of Civilization
 Oketra's Monument
 Path to Exile
 Plains
-Plateau
 Professional Face-Breaker
 Ragavan, Nimble Pilferer
 Raise the Past
@@ -88,3 +86,5 @@ Windcrag Siege
 Arabella, Abandoned Doll
 Dusk // Dawn
 Purphoros, God of the Forge
+Sunbillow Verge
+Chaos Warp

@@ -51,7 +51,6 @@ Mystic Sanctuary
 Noxious Revival
 Oakhollow Village
 Polluted Delta
-Pond Prophet
 Rejuvenating Springs
 Riverchurn Monument
 Shifting Woodland
@@ -88,6 +87,7 @@ Basalt Monolith
 Roaming Throne
 Scute Swarm
 Cephalid Illusionist
+Leveler
 Shuko
 Oversimplify
 Fabricate
