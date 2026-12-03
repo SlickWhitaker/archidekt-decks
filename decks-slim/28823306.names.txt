@@ -3,6 +3,7 @@ Marsh Flats
 Wooded Foothills
 Bloodstained Mire
 Taiga
+Mana Confluence
 Abrupt Decay
 Arcane Signet
 Ashnod's Altar

@@ -72,6 +72,16 @@
       "text": "({T}: Add {R} or {G}.)"
     },
     {
+      "name": "Mana Confluence",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}, Pay 1 life: Add one mana of any color."
+    },
+    {
       "name": "Abrupt Decay",
       "quantity": 1,
       "board": "main",
@@ -395,7 +405,7 @@
     },
     {
       "name": "Forest",
-      "quantity": 8,
+      "quantity": 7,
       "board": "main",
       "colors": [],
       "colorIdentity": [
