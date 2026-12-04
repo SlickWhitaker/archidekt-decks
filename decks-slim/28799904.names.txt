@@ -1,7 +1,6 @@
 Grand Crescendo
 Martial Coup
 Mass Polymorph
-Occult Epiphany
 Shark Typhoon
 Synthetic Destiny
 Archfiend of Despair
@@ -12,10 +11,8 @@ Whirlwind of Thought
 Mystic Gate
 Prairie Stream
 Swords to Plowshares
-Brainstorm
 Izzet Signet
 Talisman of Creativity
-Venser, Fervent Forger
 Turbulent Crater
 Flawless Maneuver
 Chromatic Lantern
@@ -60,16 +57,11 @@ Serra's Emissary
 White Sun's Twilight
 Talisman of Dominance
 Nissa, Leyline Tamer
-Omnath, Locus of the Void
 Dack Fayden, Helping Hand
-Ob Nixilis, the Ascended
 Teferi's Reproach
 Avacyn, Angel of Horror
-Jhoira, Weatherlight Corsair
 Jace, Multiverse Architect
-Niv-Mizzet, Ghost Counsel
 Tamiyo, Upriser Crowned
-The Ur-Sphinx
 Darksteel Angel
 Ginger, Queen of Sweets
 Memnarch, the Warden
@@ -88,6 +80,14 @@ Contaminated Landscape
 Perilous Landscape
 Island
 Mountain
-Path of Ancestry
 Plains
 Swamp
+Inkshield
+Spark Double
+Hullbreaker Horror
+Vraska, Betrayal's Sting
+Counterspell
+Otawara, Soaring City
+Summoner's Sending
+Ardyn, the Usurper
+Archfiend of Depravity

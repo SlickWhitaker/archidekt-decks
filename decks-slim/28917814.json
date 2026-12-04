@@ -710,16 +710,6 @@
       "text": "{T}: Add one mana of any color that a land an opponent controls could produce."
     },
     {
-      "name": "Grim Monolith",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [],
-      "manaValue": 2,
-      "type": "Artifact",
-      "text": "This artifact doesn't untap during your untap step.\n{T}: Add {C}{C}{C}.\n{4}: Untap this artifact."
-    },
-    {
       "name": "Mana Vault",
       "quantity": 1,
       "board": "main",
@@ -1319,6 +1309,16 @@
       "manaValue": 7,
       "type": "Creature — Sphinx",
       "text": "Flying\nWhenever a creature with flying attacks, you may draw a card."
+    },
+    {
+      "name": "Grim Monolith",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 2,
+      "type": "Artifact",
+      "text": "This artifact doesn't untap during your untap step.\n{T}: Add {C}{C}{C}.\n{4}: Untap this artifact."
     }
   ]
 }
