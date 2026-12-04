@@ -506,9 +506,9 @@
       "namesFile": "28799904.names.txt",
       "cardsFile": "28799904.cards.jsonl",
       "metaFile": "28799904.meta.json",
-      "fullBytes": 288885,
-      "analysisBytes": 29915,
-      "reductionPercent": 89.6
+      "fullBytes": 288498,
+      "analysisBytes": 29484,
+      "reductionPercent": 89.8
     },
     {
       "id": 28823306,

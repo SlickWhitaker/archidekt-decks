@@ -57,7 +57,6 @@ Serra's Emissary
 White Sun's Twilight
 Talisman of Dominance
 Nissa, Leyline Tamer
-Dack Fayden, Helping Hand
 Teferi's Reproach
 Avacyn, Angel of Horror
 Jace, Multiverse Architect
@@ -77,7 +76,6 @@ Elspeth, Sun's Champion
 Talisman of Indulgence
 Talisman of Progress
 Contaminated Landscape
-Perilous Landscape
 Island
 Mountain
 Plains
@@ -91,3 +89,5 @@ Otawara, Soaring City
 Summoner's Sending
 Ardyn, the Usurper
 Archfiend of Depravity
+Armaggon, Future Shark
+Windswept Heath
