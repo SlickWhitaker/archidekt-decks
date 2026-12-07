@@ -19,6 +19,20 @@
   },
   "cards": [
     {
+      "name": "Venser, Shaper Savant",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Blue"
+      ],
+      "colorIdentity": [
+        "Blue"
+      ],
+      "manaValue": 4,
+      "type": "Legendary Creature — Human Wizard",
+      "text": "Flash (You may cast this spell any time you could cast an instant.)\nWhen Venser enters, return target spell or permanent to its owner's hand."
+    },
+    {
       "name": "Displacer Kitten",
       "quantity": 1,
       "board": "main",
@@ -1230,20 +1244,6 @@
       "manaValue": 0,
       "type": "Basic Land — Forest",
       "text": "({T}: Add {G}.)"
-    },
-    {
-      "name": "Blinking Spirit",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "White"
-      ],
-      "colorIdentity": [
-        "White"
-      ],
-      "manaValue": 4,
-      "type": "Creature — Spirit",
-      "text": "{0}: Return this creature to its owner's hand."
     },
     {
       "name": "Peregrine Drake",

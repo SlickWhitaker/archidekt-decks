@@ -1,3 +1,4 @@
+Venser, Shaper Savant
 Displacer Kitten
 Hinterland Harbor
 Glacial Fortress
@@ -91,7 +92,6 @@ Brushland
 Adarkar Wastes
 Freed from the Real
 Forest
-Blinking Spirit
 Peregrine Drake
 Thousand-Year Elixir
 Kiora, Behemoth Beckoner

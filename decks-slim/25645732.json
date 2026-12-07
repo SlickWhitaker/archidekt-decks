@@ -118,18 +118,18 @@
       "text": "At the beginning of combat on your turn, create a token that's a copy of equipped creature, except the token isn't legendary. That token gains haste.\nEquip {5}"
     },
     {
-      "name": "Danitha Capashen, Paragon",
+      "name": "Beast Within",
       "quantity": 1,
       "board": "main",
       "colors": [
-        "White"
+        "Green"
       ],
       "colorIdentity": [
-        "White"
+        "Green"
       ],
       "manaValue": 3,
-      "type": "Legendary Creature — Human Knight",
-      "text": "First strike, vigilance, lifelink\nAura and Equipment spells you cast cost {1} less to cast."
+      "type": "Instant",
+      "text": "Destroy target permanent. Its controller creates a 3/3 green Beast creature token."
     },
     {
       "name": "Dispatch",
