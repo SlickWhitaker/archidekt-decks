@@ -1,3 +1,4 @@
+Training Center
 Grand Crescendo
 Martial Coup
 Mass Polymorph
@@ -33,7 +34,6 @@ Fetid Heath
 Glacial Fortress
 Isolated Chapel
 Kher Keep
-Restless Anchorage
 Restless Spire
 Shivan Reef
 Sulfur Falls

@@ -6,7 +6,6 @@ Ashnod's Altar
 Goblin Bombardment
 Aggravated Assault
 Battlemage's Bracers
-Blasphemous Act
 Blood Moon
 Castle Embereth
 Cavern of Souls
@@ -56,6 +55,7 @@ Thousand-Year Elixir
 Urza's Incubator
 Zealous Conscripts
 Fable of the Mirror-Breaker // Reflection of Kiki-Jiki
+Arcane Signet
 War Room
 Arena of Glory
 Sokenzan, Crucible of Defiance

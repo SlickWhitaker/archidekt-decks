@@ -2,9 +2,7 @@ Cloud, Ex-SOLDIER
 Aggravated Assault
 Ardenn, Intrepid Archaeologist
 Fighter Class
-Armored Skyhunter
 Temple Garden
-Helm of the Host
 Beast Within
 Dispatch
 Trailblazer's Boots
@@ -71,11 +69,13 @@ Sram, Senior Edificer
 Smothering Tithe
 Jeska's Will
 Gamble
+Wrecking Ball Arm
+Open the Armory
+Conqueror's Flail
 Akiri, Fearless Voyager
 Teferi's Protection
 Cloud, Midgar Mercenary
 Flawless Maneuver
-Nature's Claim
 Blacksmith's Skill
 Arid Mesa
 Wooded Foothills
