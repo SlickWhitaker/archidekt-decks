@@ -327,9 +327,9 @@
       "namesFile": "25646583.names.txt",
       "cardsFile": "25646583.cards.jsonl",
       "metaFile": "25646583.meta.json",
-      "fullBytes": 304175,
-      "analysisBytes": 31294,
-      "reductionPercent": 89.7
+      "fullBytes": 304997,
+      "analysisBytes": 31696,
+      "reductionPercent": 89.6
     },
     {
       "id": 25646611,
@@ -459,7 +459,7 @@
     },
     {
       "id": 27887634,
-      "name": "Helga 2.0",
+      "name": "Helga",
       "format": 3,
       "commander": [
         "Helga, Skittish Seer"
@@ -479,8 +479,8 @@
       "namesFile": "27887634.names.txt",
       "cardsFile": "27887634.cards.jsonl",
       "metaFile": "27887634.meta.json",
-      "fullBytes": 306318,
-      "analysisBytes": 29879,
+      "fullBytes": 306314,
+      "analysisBytes": 29875,
       "reductionPercent": 90.2
     },
     {
@@ -637,32 +637,6 @@
       "fullBytes": 297261,
       "analysisBytes": 30146,
       "reductionPercent": 89.9
-    },
-    {
-      "id": 28853850,
-      "name": "Helga goes Turbo",
-      "format": 3,
-      "commander": [
-        "Helga, Skittish Seer"
-      ],
-      "colorIdentity": [
-        "Blue",
-        "Green",
-        "White"
-      ],
-      "counts": {
-        "main": 99,
-        "commander": 1,
-        "maybeboard": 0,
-        "sideboard": 0,
-        "total": 100
-      },
-      "namesFile": "28853850.names.txt",
-      "cardsFile": "28853850.cards.jsonl",
-      "metaFile": "28853850.meta.json",
-      "fullBytes": 301251,
-      "analysisBytes": 29307,
-      "reductionPercent": 90.3
     },
     {
       "id": 28854021,

@@ -26,7 +26,6 @@ Deathcap Glade
 Doubling Season
 Dreamroot Cascade
 Drowned Catacomb
-Experiment Kraj
 Forest
 Glasspool Mimic // Glasspool Shore
 Greater Good
@@ -64,7 +63,6 @@ Three Tree City
 Uchuulon
 Undergrowth Stadium
 Urborg, Tomb of Yawgmoth
-Urza's Incubator
 Verdant Catacombs
 Watery Grave
 Woodland Cemetery
@@ -82,7 +80,6 @@ Toxic Deluge
 Yawgmoth, Thran Physician
 Maskwood Nexus
 Skullclamp
-Necrotic Ooze
 Pitiless Plunderer
 Altar of the Brood
 Nim Deathmantle
@@ -95,3 +92,6 @@ Diabolic Intent
 Swan Song
 Mana Vault
 Gelatinous Cube
+Harmonized Crescendo
+The One Ring
+Mystic Remora
