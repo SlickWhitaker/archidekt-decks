@@ -65,20 +65,6 @@
       "text": "{T}: Add one mana of any color in your commander's color identity."
     },
     {
-      "name": "Archfiend of Ifnir",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 5,
-      "type": "Creature — Demon",
-      "text": "Flying\nWhenever you cycle or discard another card, put a -1/-1 counter on each creature your opponents control.\nCycling {2} ({2}, Discard this card: Draw a card.)"
-    },
-    {
       "name": "Asylum Visitor",
       "quantity": 1,
       "board": "main",
@@ -433,20 +419,6 @@
       "text": "{T}: Add {C}.\n{1}, {T}, Sacrifice this artifact: Draw a card."
     },
     {
-      "name": "Mindlash Sliver",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 1,
-      "type": "Creature — Sliver",
-      "text": "All Slivers have \"{1}, Sacrifice this permanent: Each player discards a card.\""
-    },
-    {
       "name": "Necrogen Mists",
       "quantity": 1,
       "board": "main",
@@ -489,20 +461,6 @@
       "text": "When this creature enters, each opponent discards a card."
     },
     {
-      "name": "Nezumi Shortfang // Stabwhisker the Odious",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 2,
-      "type": "Creature — Rat Rogue",
-      "text": "Nezumi Shortfang: {1}{B}, {T}: Target opponent discards a card. Then if that player has no cards in hand, flip this creature. | Stabwhisker the Odious: At the beginning of each opponent's upkeep, that player loses 1 life for each card fewer than three in their hand."
-    },
-    {
       "name": "Oppression",
       "quantity": 1,
       "board": "main",
@@ -515,20 +473,6 @@
       "manaValue": 3,
       "type": "Enchantment",
       "text": "Whenever a player casts a spell, that player discards a card."
-    },
-    {
-      "name": "Phyrexian Reclamation",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 1,
-      "type": "Enchantment",
-      "text": "{1}{B}, Pay 2 life: Return target creature card from your graveyard to your hand."
     },
     {
       "name": "Quest for the Nihil Stone",
@@ -1007,6 +951,50 @@
       "manaValue": 0,
       "type": "Legendary Land",
       "text": "{T}: Add {C}.\n{2}, {T}: Choose a color. Add an amount of mana of that color equal to your devotion to that color. (Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents you control.)"
+    },
+    {
+      "name": "Mindcrank",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 2,
+      "type": "Artifact",
+      "text": "Whenever an opponent loses life, that player mills that many cards. (Damage causes loss of life.)"
+    },
+    {
+      "name": "Commander's Sphere",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 3,
+      "type": "Artifact",
+      "text": "{T}: Add one mana of any color in your commander's color identity.\nSacrifice this artifact: Draw a card."
+    },
+    {
+      "name": "Arterial Flow",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 3,
+      "type": "Sorcery",
+      "text": "Each opponent discards two cards. If you control a Vampire, each opponent loses 2 life and you gain 2 life."
+    },
+    {
+      "name": "Geier Reach Sanitarium",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Legendary Land",
+      "text": "{T}: Add {C}.\n{2}, {T}: Each player draws a card, then discards a card."
     }
   ]
 }
