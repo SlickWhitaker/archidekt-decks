@@ -333,9 +333,9 @@
       "quantity": 1,
       "board": "commander",
       "colors": [
+        "White",
         "Green",
-        "Red",
-        "White"
+        "Red"
       ],
       "colorIdentity": [
         "White",
