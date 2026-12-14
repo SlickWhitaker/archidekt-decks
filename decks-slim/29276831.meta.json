@@ -1,12 +1,13 @@
 {
-  "id": 28852914,
-  "name": "Arabella, Porcelain Creeper",
+  "id": 29276831,
+  "name": "Yshtola, Night's Blessed",
   "format": 3,
   "commander": [
-    "Arabella, Abandoned Doll"
+    "Y'shtola, Night's Blessed"
   ],
   "colorIdentity": [
-    "Red",
+    "Black",
+    "Blue",
     "White"
   ],
   "counts": {

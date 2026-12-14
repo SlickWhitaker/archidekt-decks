@@ -1,0 +1,16 @@
+{
+  "id": 29276747,
+  "name": "Ginger, Queen of Sweets",
+  "format": 3,
+  "commander": [
+    "Ginger, Queen of Sweets"
+  ],
+  "colorIdentity": [],
+  "counts": {
+    "main": 99,
+    "commander": 1,
+    "maybeboard": 0,
+    "sideboard": 0,
+    "total": 100
+  }
+}
