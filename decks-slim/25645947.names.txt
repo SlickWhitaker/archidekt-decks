@@ -32,7 +32,6 @@ Flawless Maneuver
 Godless Shrine
 Herald's Horn
 Isolated Chapel
-Kalitas, Traitor of Ghet
 Living Death
 Luxury Suite
 Marsh Flats
@@ -91,3 +90,4 @@ Indulgent Aristocrat
 Legion Lieutenant
 Bloodline Keeper // Lord of Lineage
 Master of Dark Rites
+Teysa Karlov

@@ -47,7 +47,6 @@ Stroke of Midnight
 Brainsurge
 Fact or Fiction
 Despark
-Azorius Signet
 Dimir Signet
 Rakdos Signet
 Radiant Summit
@@ -91,3 +90,4 @@ Ardyn, the Usurper
 Archfiend of Depravity
 Armaggon, Future Shark
 Windswept Heath
+Talisman of Conviction

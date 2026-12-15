@@ -47,7 +47,6 @@
 {"name":"Brainsurge","quantity":1,"board":"main","colors":["Blue"],"colorIdentity":["Blue"],"manaValue":3,"type":"Instant","text":"Draw four cards, then put two cards from your hand on top of your library in any order."}
 {"name":"Fact or Fiction","quantity":1,"board":"main","colors":["Blue"],"colorIdentity":["Blue"],"manaValue":4,"type":"Instant","text":"Reveal the top five cards of your library. An opponent separates those cards into two piles. Put one pile into your hand and the other into your graveyard."}
 {"name":"Despark","quantity":1,"board":"main","colors":["White","Black"],"colorIdentity":["White","Black"],"manaValue":2,"type":"Instant","text":"Exile target permanent with mana value 4 or greater."}
-{"name":"Azorius Signet","quantity":1,"board":"main","colors":[],"colorIdentity":["White","Blue"],"manaValue":2,"type":"Artifact","text":"{1}, {T}: Add {W}{U}."}
 {"name":"Dimir Signet","quantity":1,"board":"main","colors":[],"colorIdentity":["Blue","Black"],"manaValue":2,"type":"Artifact","text":"{1}, {T}: Add {U}{B}."}
 {"name":"Rakdos Signet","quantity":1,"board":"main","colors":[],"colorIdentity":["Black","Red"],"manaValue":2,"type":"Artifact","text":"{1}, {T}: Add {B}{R}."}
 {"name":"Radiant Summit","quantity":1,"board":"main","colors":[],"colorIdentity":["White","Red"],"manaValue":0,"type":"Land — Plains Mountain","text":"({T}: Add {R} or {W}.)\nThis land enters tapped unless you control two or more basic lands."}
@@ -91,3 +90,4 @@
 {"name":"Archfiend of Depravity","quantity":1,"board":"main","colors":["Black"],"colorIdentity":["Black"],"manaValue":5,"type":"Creature — Demon","text":"Flying\nAt the beginning of each opponent's end step, that player chooses up to two creatures they control, then sacrifices the rest."}
 {"name":"Armaggon, Future Shark","quantity":1,"board":"main","colors":["Black"],"colorIdentity":["Black"],"manaValue":8,"type":"Legendary Creature — Horror Mutant Shark","text":"Flash\nWhen Armaggon enters, destroy up to three target creatures."}
 {"name":"Windswept Heath","quantity":1,"board":"main","colors":[],"colorIdentity":[],"manaValue":0,"type":"Land","text":"{T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Plains card, put it onto the battlefield, then shuffle."}
+{"name":"Talisman of Conviction","quantity":1,"board":"main","colors":[],"colorIdentity":["White","Red"],"manaValue":2,"type":"Artifact","text":"{T}: Add {C}.\n{T}: Add {R} or {W}. This artifact deals 1 damage to you."}
