@@ -963,20 +963,6 @@
       "text": "This spell can't be countered.\nWard—Pay 2 life.\nSpells you control can't be countered.\nOther creatures you control have \"Ward—Pay 2 life.\""
     },
     {
-      "name": "Thrill of Possibility",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Red"
-      ],
-      "colorIdentity": [
-        "Red"
-      ],
-      "manaValue": 2,
-      "type": "Instant",
-      "text": "As an additional cost to cast this spell, discard a card.\nDraw two cards."
-    },
-    {
       "name": "Krenko, Tin Street Kingpin",
       "quantity": 1,
       "board": "main",
@@ -1017,6 +1003,20 @@
       "manaValue": 1,
       "type": "Creature — Goblin Shaman",
       "text": "Sacrifice a Goblin: Regenerate target creature."
+    },
+    {
+      "name": "Delayed Blast Fireball",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 3,
+      "type": "Instant",
+      "text": "Delayed Blast Fireball deals 2 damage to each opponent and each creature they control. If this spell was cast from exile, it deals 5 damage to each opponent and each creature they control instead.\nForetell {4}{R}{R} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)"
     }
   ]
 }
