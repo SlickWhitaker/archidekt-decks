@@ -5,7 +5,6 @@ Goblin Rabblemaster
 Ashnod's Altar
 Goblin Bombardment
 Aggravated Assault
-Battlemage's Bracers
 Blood Moon
 Castle Embereth
 Cavern of Souls
@@ -76,3 +75,4 @@ Hexing Squelcher
 Thrill of Possibility
 Krenko, Tin Street Kingpin
 Hobgoblin Bandit Lord
+Goblin Chirurgeon

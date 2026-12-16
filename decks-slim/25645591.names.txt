@@ -30,7 +30,6 @@ Ganax, Astral Hunter
 Garruk's Uprising
 Goldspan Dragon
 Greater Good
-Harbinger of the Hunt
 Haven of the Spirit Dragon
 Heroic Intervention
 Hoard-Smelter Dragon
@@ -47,7 +46,6 @@ Rishkar's Expertise
 Roaming Throne
 Rootbound Crag
 Sakura-Tribe Elder
-Sarkhan, the Dragonspeaker
 Sarkhan's Triumph
 Savage Ventmaw
 Scourge of Valkas
@@ -68,9 +66,11 @@ Urza's Incubator
 Vandalblast
 Verix Bladewing
 Wrathful Red Dragon
-Draconic Disciple
 Atarka, World Render
 Hellkite Tyrant
 Harmonize
 Return of the Wildspeaker
 Aggravated Assault
+Thundermaw Hellkite
+Fellwar Stone
+Gamble

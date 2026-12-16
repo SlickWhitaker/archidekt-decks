@@ -56,7 +56,6 @@ Serra's Emissary
 White Sun's Twilight
 Talisman of Dominance
 Nissa, Leyline Tamer
-Teferi's Reproach
 Avacyn, Angel of Horror
 Jace, Multiverse Architect
 Tamiyo, Upriser Crowned
@@ -91,3 +90,4 @@ Archfiend of Depravity
 Armaggon, Future Shark
 Windswept Heath
 Talisman of Conviction
+Jace's Machinations

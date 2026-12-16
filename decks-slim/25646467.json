@@ -103,20 +103,6 @@
       "text": "{3}{R}{R}: Untap all creatures you control. After this main phase, there is an additional combat phase followed by an additional main phase. Activate only as a sorcery."
     },
     {
-      "name": "Battlemage's Bracers",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Red"
-      ],
-      "colorIdentity": [
-        "Red"
-      ],
-      "manaValue": 3,
-      "type": "Artifact — Equipment",
-      "text": "Equipped creature has haste.\nWhenever an ability of equipped creature is activated, if it isn't a mana ability, you may pay {1}. If you do, copy that ability. You may choose new targets for the copy.\nEquip {2}"
-    },
-    {
       "name": "Blood Moon",
       "quantity": 1,
       "board": "main",
@@ -1017,6 +1003,20 @@
       "manaValue": 3,
       "type": "Creature — Goblin Rogue",
       "text": "Other Goblins you control get +1/+1.\n{R}, {T}: This creature deals damage equal to the number of Goblins that entered the battlefield under your control this turn to any target."
+    },
+    {
+      "name": "Goblin Chirurgeon",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 1,
+      "type": "Creature — Goblin Shaman",
+      "text": "Sacrifice a Goblin: Regenerate target creature."
     }
   ]
 }
