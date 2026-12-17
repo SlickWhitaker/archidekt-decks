@@ -564,7 +564,7 @@
     },
     {
       "id": 28852937,
-      "name": "Vivi",
+      "name": "Vivi Ornitier",
       "format": 3,
       "commander": [
         "Vivi Ornitier"
@@ -583,8 +583,8 @@
       "namesFile": "28852937.names.txt",
       "cardsFile": "28852937.cards.jsonl",
       "metaFile": "28852937.meta.json",
-      "fullBytes": 317460,
-      "analysisBytes": 30619,
+      "fullBytes": 317469,
+      "analysisBytes": 30628,
       "reductionPercent": 90.4
     },
     {
