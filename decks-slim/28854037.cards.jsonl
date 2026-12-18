@@ -68,7 +68,7 @@
 {"name":"Rakdos Signet","quantity":1,"board":"main","colors":[],"colorIdentity":["Black","Red"],"manaValue":2,"type":"Artifact","text":"{1}, {T}: Add {B}{R}."}
 {"name":"Reliquary Tower","quantity":1,"board":"main","colors":[],"colorIdentity":[],"manaValue":0,"type":"Land","text":"You have no maximum hand size.\n{T}: Add {C}."}
 {"name":"Royal Assassin","quantity":1,"board":"main","colors":["Black"],"colorIdentity":["Black"],"manaValue":3,"type":"Creature — Human Assassin","text":"{T}: Destroy target tapped creature."}
-{"name":"Ruinous Ultimatum","quantity":1,"board":"main","colors":["White","Red","Black"],"colorIdentity":["White","Black","Red"],"manaValue":7,"type":"Sorcery","text":"Destroy all nonland permanents your opponents control."}
+{"name":"Ruinous Ultimatum","quantity":1,"board":"main","colors":["Red","Black","White"],"colorIdentity":["White","Black","Red"],"manaValue":7,"type":"Sorcery","text":"Destroy all nonland permanents your opponents control."}
 {"name":"Sacred Foundry","quantity":1,"board":"main","colors":[],"colorIdentity":["White","Red"],"manaValue":0,"type":"Land — Plains Mountain","text":"({T}: Add {R} or {W}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped."}
 {"name":"Savai Triome","quantity":1,"board":"main","colors":[],"colorIdentity":["White","Black","Red"],"manaValue":0,"type":"Land — Plains Swamp Mountain","text":"({T}: Add {R}, {W}, or {B}.)\nThis land enters tapped.\nCycling {3} ({3}, Discard this card: Draw a card.)"}
 {"name":"Scrubland","quantity":1,"board":"main","colors":[],"colorIdentity":["White","Black"],"manaValue":0,"type":"Land — Plains Swamp","text":"({T}: Add {W} or {B}.)"}
