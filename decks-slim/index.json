@@ -352,7 +352,7 @@
       "namesFile": "25646611.names.txt",
       "cardsFile": "25646611.cards.jsonl",
       "metaFile": "25646611.meta.json",
-      "fullBytes": 276005,
+      "fullBytes": 275982,
       "analysisBytes": 26671,
       "reductionPercent": 90.3
     },
@@ -506,7 +506,7 @@
       "namesFile": "28799904.names.txt",
       "cardsFile": "28799904.cards.jsonl",
       "metaFile": "28799904.meta.json",
-      "fullBytes": 290983,
+      "fullBytes": 290960,
       "analysisBytes": 29421,
       "reductionPercent": 89.9
     },
