@@ -22,10 +22,8 @@ Gilded Goose
 Gollum, Obsessed Stalker
 Gwaihir, Greatest of the Eagles
 Gyome, Master Chef
-Hithlain Rope
 Lotho, Corrupt Shirriff
 Many Partings
-Mentor of the Meek
 Merry, Warden of Isengard
 Mirkwood Bats
 Mortality Spear
@@ -79,7 +77,6 @@ Brushland
 Butterbur, Bree Innkeeper
 Canopy Vista
 Cauldron Familiar
-Chromatic Lantern
 Viscera Seer
 Eladamri's Call
 Chord of Calling
@@ -89,3 +86,6 @@ Basking Broodscale
 Sam, Loyal Attendant
 Altar of the Brood
 Assassin's Trophy
+Exquisite Blood
+Nature's Lore
+Prize Pig
