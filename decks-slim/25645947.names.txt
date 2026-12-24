@@ -88,6 +88,6 @@ Tainted Field
 Shattered Sanctum
 Indulgent Aristocrat
 Legion Lieutenant
-Bloodline Keeper // Lord of Lineage
 Master of Dark Rites
 Teysa Karlov
+Marauding Blight-Priest

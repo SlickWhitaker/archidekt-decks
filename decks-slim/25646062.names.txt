@@ -58,7 +58,6 @@ Stubborn Denial
 Summon: Leviathan
 Svyelun of Sea and Sky
 Swan Song
-Swiftfoot Boots
 The Ozolith
 Thieving Skydiver
 Tishana's Tidebinder
@@ -83,3 +82,4 @@ Nature's Lore
 Worldly Tutor
 Seedborn Muse
 Birds of Paradise
+Heroic Intervention

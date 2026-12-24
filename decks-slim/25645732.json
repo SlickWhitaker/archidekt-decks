@@ -498,19 +498,6 @@
       "text": "As this land enters, you may reveal a Mountain or Plains card from your hand. If you don't, this land enters tapped.\n{T}: Add {R} or {W}."
     },
     {
-      "name": "Gongaga, Reactor Town",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [
-        "Red",
-        "Green"
-      ],
-      "manaValue": 0,
-      "type": "Land — Town",
-      "text": "This land enters tapped.\n{T}: Add {R} or {G}."
-    },
-    {
       "name": "Mountain",
       "quantity": 1,
       "board": "main",
@@ -1252,6 +1239,19 @@
       "manaValue": 2,
       "type": "Legendary Artifact — Equipment",
       "text": "Equipped creature gets +1/+1.\nWhenever equipped creature attacks, you may search your library for a basic land card, put it onto the battlefield tapped, then shuffle.\nEquip {2}"
+    },
+    {
+      "name": "Stomping Ground",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [
+        "Red",
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land — Mountain Forest",
+      "text": "({T}: Add {R} or {G}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped."
     }
   ]
 }

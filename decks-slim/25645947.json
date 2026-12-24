@@ -1199,20 +1199,6 @@
       "text": "Other Vampires you control get +1/+1."
     },
     {
-      "name": "Bloodline Keeper // Lord of Lineage",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 4,
-      "type": "Creature — Vampire",
-      "text": "Bloodline Keeper: Flying\n{T}: Create a 2/2 black Vampire creature token with flying.\n{B}: Transform this creature. Activate only if you control five or more Vampires. | Lord of Lineage: Flying\nOther Vampire creatures you control get +2/+2.\n{T}: Create a 2/2 black Vampire creature token with flying."
-    },
-    {
       "name": "Master of Dark Rites",
       "quantity": 1,
       "board": "main",
@@ -1241,6 +1227,20 @@
       "manaValue": 4,
       "type": "Legendary Creature — Human Advisor",
       "text": "If a creature dying causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.\nCreature tokens you control have vigilance and lifelink."
+    },
+    {
+      "name": "Marauding Blight-Priest",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 3,
+      "type": "Creature — Vampire Cleric",
+      "text": "Whenever you gain life, each opponent loses 1 life."
     }
   ]
 }
