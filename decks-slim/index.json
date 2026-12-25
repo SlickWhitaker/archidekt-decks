@@ -21,7 +21,7 @@
       "namesFile": "25645511.names.txt",
       "cardsFile": "25645511.cards.jsonl",
       "metaFile": "25645511.meta.json",
-      "fullBytes": 270843,
+      "fullBytes": 270943,
       "analysisBytes": 25650,
       "reductionPercent": 90.5
     },
@@ -125,7 +125,7 @@
       "namesFile": "25645947.names.txt",
       "cardsFile": "25645947.cards.jsonl",
       "metaFile": "25645947.meta.json",
-      "fullBytes": 292560,
+      "fullBytes": 292758,
       "analysisBytes": 28012,
       "reductionPercent": 90.4
     },
@@ -152,7 +152,7 @@
       "namesFile": "25645985.names.txt",
       "cardsFile": "25645985.cards.jsonl",
       "metaFile": "25645985.meta.json",
-      "fullBytes": 291340,
+      "fullBytes": 291410,
       "analysisBytes": 30349,
       "reductionPercent": 89.6
     },
@@ -301,8 +301,8 @@
       "namesFile": "25646532.names.txt",
       "cardsFile": "25646532.cards.jsonl",
       "metaFile": "25646532.meta.json",
-      "fullBytes": 239505,
-      "analysisBytes": 23458,
+      "fullBytes": 239424,
+      "analysisBytes": 23355,
       "reductionPercent": 90.2
     },
     {
@@ -352,9 +352,9 @@
       "namesFile": "25646611.names.txt",
       "cardsFile": "25646611.cards.jsonl",
       "metaFile": "25646611.meta.json",
-      "fullBytes": 276000,
+      "fullBytes": 276492,
       "analysisBytes": 26671,
-      "reductionPercent": 90.3
+      "reductionPercent": 90.4
     },
     {
       "id": 25646635,
@@ -377,7 +377,7 @@
       "namesFile": "25646635.names.txt",
       "cardsFile": "25646635.cards.jsonl",
       "metaFile": "25646635.meta.json",
-      "fullBytes": 320565,
+      "fullBytes": 320676,
       "analysisBytes": 33394,
       "reductionPercent": 89.6
     },
@@ -427,7 +427,7 @@
       "namesFile": "25764763.names.txt",
       "cardsFile": "25764763.cards.jsonl",
       "metaFile": "25764763.meta.json",
-      "fullBytes": 228617,
+      "fullBytes": 228763,
       "analysisBytes": 24522,
       "reductionPercent": 89.3
     },
@@ -453,7 +453,7 @@
       "namesFile": "27360262.names.txt",
       "cardsFile": "27360262.cards.jsonl",
       "metaFile": "27360262.meta.json",
-      "fullBytes": 285636,
+      "fullBytes": 285678,
       "analysisBytes": 30998,
       "reductionPercent": 89.1
     },
@@ -506,7 +506,7 @@
       "namesFile": "28799904.names.txt",
       "cardsFile": "28799904.cards.jsonl",
       "metaFile": "28799904.meta.json",
-      "fullBytes": 290967,
+      "fullBytes": 291016,
       "analysisBytes": 29421,
       "reductionPercent": 89.9
     },
@@ -558,7 +558,7 @@
       "namesFile": "28851479.names.txt",
       "cardsFile": "28851479.cards.jsonl",
       "metaFile": "28851479.meta.json",
-      "fullBytes": 304161,
+      "fullBytes": 304182,
       "analysisBytes": 30695,
       "reductionPercent": 89.9
     },
@@ -635,7 +635,7 @@
       "namesFile": "28854037.names.txt",
       "cardsFile": "28854037.cards.jsonl",
       "metaFile": "28854037.meta.json",
-      "fullBytes": 295602,
+      "fullBytes": 295623,
       "analysisBytes": 28318,
       "reductionPercent": 90.4
     },
@@ -711,7 +711,7 @@
       "namesFile": "29276747.names.txt",
       "cardsFile": "29276747.cards.jsonl",
       "metaFile": "29276747.meta.json",
-      "fullBytes": 281859,
+      "fullBytes": 281908,
       "analysisBytes": 28700,
       "reductionPercent": 89.8
     },
@@ -788,7 +788,7 @@
       "namesFile": "29276831.names.txt",
       "cardsFile": "29276831.cards.jsonl",
       "metaFile": "29276831.meta.json",
-      "fullBytes": 287165,
+      "fullBytes": 287341,
       "analysisBytes": 27346,
       "reductionPercent": 90.5
     },
@@ -814,7 +814,7 @@
       "namesFile": "29276952.names.txt",
       "cardsFile": "29276952.cards.jsonl",
       "metaFile": "29276952.meta.json",
-      "fullBytes": 282918,
+      "fullBytes": 282996,
       "analysisBytes": 29464,
       "reductionPercent": 89.6
     }

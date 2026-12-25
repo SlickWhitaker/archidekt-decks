@@ -325,20 +325,6 @@
       "text": "Destroy target creature. You lose 2 life."
     },
     {
-      "name": "Let's Play a Game",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 4,
-      "type": "Sorcery",
-      "text": "Delirium — Choose one. If there are four or more card types among cards in your graveyard, choose one or more instead.\n• Creatures your opponents control get -1/-1 until end of turn.\n• Each opponent discards two cards.\n• Each opponent loses 3 life and you gain 3 life."
-    },
-    {
       "name": "Liliana of the Veil",
       "quantity": 1,
       "board": "main",
@@ -905,20 +891,6 @@
       "text": "When this creature enters, each opponent discards a card."
     },
     {
-      "name": "Burglar Rat",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 2,
-      "type": "Creature — Rat",
-      "text": "When this creature enters, each opponent discards a card."
-    },
-    {
       "name": "Sangromancer",
       "quantity": 1,
       "board": "main",
@@ -995,6 +967,34 @@
       "manaValue": 0,
       "type": "Legendary Land",
       "text": "{T}: Add {C}.\n{2}, {T}: Each player draws a card, then discards a card."
+    },
+    {
+      "name": "Damnation",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 4,
+      "type": "Sorcery",
+      "text": "Destroy all creatures. They can't be regenerated."
+    },
+    {
+      "name": "Hopeless Nightmare",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 1,
+      "type": "Enchantment",
+      "text": "When this enchantment enters, each opponent discards a card and loses 2 life.\nWhen this enchantment is put into a graveyard from the battlefield, scry 2.\n{2}{B}: Sacrifice this enchantment."
     }
   ]
 }

@@ -21,7 +21,6 @@ Fell the Profane // Fell Mire
 Go for the Throat
 Hecteyes
 Infernal Grasp
-Let's Play a Game
 Liliana of the Veil
 Liliana's Caress
 Liliana's Triumph
@@ -65,7 +64,6 @@ Thought Vessel
 Bloodchief Ascension
 Vicious Rumors
 Virus Beetle
-Burglar Rat
 Sangromancer
 Reliquary Tower
 Nykthos, Shrine to Nyx
@@ -73,3 +71,5 @@ Mindcrank
 Commander's Sphere
 Arterial Flow
 Geier Reach Sanitarium
+Damnation
+Hopeless Nightmare
