@@ -47,7 +47,6 @@ Delighted Halfling
 Elves of Deep Shadow
 Utopia Sprawl
 Wild Growth
-Village Rites
 Skullclamp
 Carrion Feeder
 Gravecrawler
@@ -79,11 +78,9 @@ Pitiless Plunderer
 Yawgmoth, Thran Physician
 Natural Order
 Sling-Gang Lieutenant
-Deadpool, Trading Card
 The One Ring
 Khan, Vengeful Heart
 Korvold, Fae-Cursed King
-Doctor Doom
 Protean Hulk
 Chthonian Nightmare
 The Soul Stone
@@ -98,3 +95,6 @@ Assassin's Trophy
 Entomb
 Sprouting Thrinax
 Reanimate
+Golgari Germination
+Demonic Tutor
+Goblin Engineer

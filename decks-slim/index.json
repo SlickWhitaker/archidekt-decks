@@ -762,7 +762,7 @@
       "namesFile": "29276792.names.txt",
       "cardsFile": "29276792.cards.jsonl",
       "metaFile": "29276792.meta.json",
-      "fullBytes": 219934,
+      "fullBytes": 219935,
       "analysisBytes": 21730,
       "reductionPercent": 90.1
     },
@@ -872,7 +872,6 @@
         "Elves of Deep Shadow",
         "Utopia Sprawl",
         "Wild Growth",
-        "Village Rites",
         "Skullclamp",
         "Carrion Feeder",
         "Arcane Signet",
@@ -900,10 +899,8 @@
         "Yawgmoth, Thran Physician",
         "Natural Order",
         "Sling-Gang Lieutenant",
-        "Deadpool, Trading Card",
         "The One Ring",
         "Korvold, Fae-Cursed King",
-        "Doctor Doom",
         "Protean Hulk",
         "The Soul Stone",
         "Beseech the Mirror",
@@ -919,8 +916,8 @@
         "Red"
       ],
       "counts": {
-        "main": 11,
-        "commander": 89,
+        "main": 14,
+        "commander": 86,
         "maybeboard": 0,
         "sideboard": 0,
         "total": 100
@@ -928,9 +925,9 @@
       "namesFile": "29649363.names.txt",
       "cardsFile": "29649363.cards.jsonl",
       "metaFile": "29649363.meta.json",
-      "fullBytes": 320991,
-      "analysisBytes": 35652,
-      "reductionPercent": 88.9
+      "fullBytes": 320611,
+      "analysisBytes": 35404,
+      "reductionPercent": 89.0
     }
   ]
 }

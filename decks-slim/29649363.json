@@ -52,7 +52,6 @@
     "Elves of Deep Shadow",
     "Utopia Sprawl",
     "Wild Growth",
-    "Village Rites",
     "Skullclamp",
     "Carrion Feeder",
     "Arcane Signet",
@@ -80,10 +79,8 @@
     "Yawgmoth, Thran Physician",
     "Natural Order",
     "Sling-Gang Lieutenant",
-    "Deadpool, Trading Card",
     "The One Ring",
     "Korvold, Fae-Cursed King",
-    "Doctor Doom",
     "Protean Hulk",
     "The Soul Stone",
     "Beseech the Mirror",
@@ -99,8 +96,8 @@
     "Red"
   ],
   "counts": {
-    "main": 11,
-    "commander": 89,
+    "main": 14,
+    "commander": 86,
     "maybeboard": 0,
     "sideboard": 0,
     "total": 100
@@ -720,20 +717,6 @@
       "text": "Enchant land\nWhenever enchanted land is tapped for mana, its controller adds an additional {G}."
     },
     {
-      "name": "Village Rites",
-      "quantity": 1,
-      "board": "commander",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 1,
-      "type": "Instant",
-      "text": "As an additional cost to cast this spell, sacrifice a creature.\nDraw two cards."
-    },
-    {
       "name": "Skullclamp",
       "quantity": 1,
       "board": "commander",
@@ -1156,22 +1139,6 @@
       "text": "When this creature enters, create two 1/1 red Goblin creature tokens.\nSacrifice a Goblin: Target player loses 1 life and you gain 1 life."
     },
     {
-      "name": "Deadpool, Trading Card",
-      "quantity": 1,
-      "board": "commander",
-      "colors": [
-        "Red",
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black",
-        "Red"
-      ],
-      "manaValue": 4,
-      "type": "Legendary Creature — Mutant Mercenary Hero",
-      "text": "As Deadpool enters, you may exchange his text box and another creature's.\nAt the beginning of your upkeep, you lose 3 life.\n{3}, Sacrifice this creature: Each other player draws a card."
-    },
-    {
       "name": "The One Ring",
       "quantity": 1,
       "board": "commander",
@@ -1212,20 +1179,6 @@
       "manaValue": 5,
       "type": "Legendary Creature — Dragon Noble",
       "text": "Flying\nWhenever Korvold enters or attacks, sacrifice another permanent.\nWhenever you sacrifice a permanent, put a +1/+1 counter on Korvold and draw a card."
-    },
-    {
-      "name": "Doctor Doom",
-      "quantity": 1,
-      "board": "commander",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 6,
-      "type": "Legendary Creature — Human Scientist Villain",
-      "text": "When Doctor Doom enters, create two 3/3 colorless Robot Villain artifact creature tokens named Doombot.\nAs long as you control an artifact creature or a Plan, Doctor Doom has indestructible.\nAt the beginning of your end step, you draw a card and lose 1 life."
     },
     {
       "name": "Protean Hulk",
@@ -1433,6 +1386,50 @@
       "manaValue": 1,
       "type": "Sorcery",
       "text": "Put target creature card from a graveyard onto the battlefield under your control. You lose life equal to that card's mana value."
+    },
+    {
+      "name": "Golgari Germination",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Green",
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Green"
+      ],
+      "manaValue": 3,
+      "type": "Enchantment",
+      "text": "Whenever a nontoken creature you control dies, create a 1/1 green Saproling creature token."
+    },
+    {
+      "name": "Demonic Tutor",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 2,
+      "type": "Sorcery",
+      "text": "Search your library for a card, put that card into your hand, then shuffle."
+    },
+    {
+      "name": "Goblin Engineer",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 2,
+      "type": "Creature — Goblin Artificer",
+      "text": "When this creature enters, you may search your library for an artifact card, put it into your graveyard, then shuffle.\n{R}, {T}, Sacrifice an artifact: Return target artifact card with mana value 3 or less from your graveyard to the battlefield."
     }
   ]
 }
