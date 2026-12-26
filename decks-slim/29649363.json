@@ -1,0 +1,1438 @@
+{
+  "id": 29649363,
+  "name": "Slimefoot & Squee",
+  "format": 3,
+  "commander": [
+    "Slimefoot and Squee",
+    "Bloodstained Mire",
+    "Blood Crypt",
+    "Raucous Theater",
+    "Verdant Catacombs",
+    "Overgrown Tomb",
+    "Underground Mortuary",
+    "Wooded Foothills",
+    "Stomping Ground",
+    "Commercial District",
+    "Ziatora's Proving Ground",
+    "Tarnished Citadel",
+    "City of Brass",
+    "Starting Town",
+    "Multiversal Passage",
+    "Blazemire Verge",
+    "Thornspire Verge",
+    "Wastewood Verge",
+    "Luxury Suite",
+    "Undergrowth Stadium",
+    "Spire Garden",
+    "Sulfurous Springs",
+    "Llanowar Wastes",
+    "Karplusan Forest",
+    "Command Tower",
+    "Mount Doom",
+    "Urborg, Tomb of Yawgmoth",
+    "Yavimaya, Cradle of Growth",
+    "Boseiju, Who Endures",
+    "Susur Secundi, Void Altar",
+    "Shifting Woodland",
+    "Gemstone Caverns",
+    "Phyrexian Tower",
+    "Forest",
+    "Mountain",
+    "Swamp",
+    "Prismatic Vista",
+    "Boggart Trawler // Boggart Bog",
+    "Troll of Khazad-dûm",
+    "Oliphaunt",
+    "Generous Ent",
+    "Sol Ring",
+    "Ignoble Hierarch",
+    "Birds of Paradise",
+    "Deathrite Shaman",
+    "Delighted Halfling",
+    "Elves of Deep Shadow",
+    "Utopia Sprawl",
+    "Wild Growth",
+    "Village Rites",
+    "Skullclamp",
+    "Carrion Feeder",
+    "Arcane Signet",
+    "The Sackville-Bagginses",
+    "Badgermole Cub",
+    "Goblin Bombardment",
+    "Altar of Dementia",
+    "Abrupt Decay",
+    "The Meathook Massacre",
+    "Blood Artist",
+    "Goblin Recruiter",
+    "Mogg War Marshal",
+    "Undercellar Myconid",
+    "Phyrexian Altar",
+    "Warren Soultrader",
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+    "Grist, the Hunger Tide",
+    "Formidable Speaker",
+    "Eldritch Evolution",
+    "Goblin Matron",
+    "Food Chain",
+    "Pia, Aether Ascetic",
+    "Birthing Pod",
+    "Pitiless Plunderer",
+    "Yawgmoth, Thran Physician",
+    "Natural Order",
+    "Sling-Gang Lieutenant",
+    "Deadpool, Trading Card",
+    "The One Ring",
+    "Korvold, Fae-Cursed King",
+    "Doctor Doom",
+    "Protean Hulk",
+    "The Soul Stone",
+    "Beseech the Mirror",
+    "Orcish Bowmasters",
+    "Chatterfang, Squirrel General",
+    "Faithless Looting",
+    "Artifact Mutation",
+    "General Kreat, the Boltbringer"
+  ],
+  "colorIdentity": [
+    "Black",
+    "Green",
+    "Red"
+  ],
+  "counts": {
+    "main": 11,
+    "commander": 89,
+    "maybeboard": 0,
+    "sideboard": 0,
+    "total": 100
+  },
+  "cards": [
+    {
+      "name": "Slimefoot and Squee",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green",
+        "Red",
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Red",
+        "Green"
+      ],
+      "manaValue": 3,
+      "type": "Legendary Creature — Goblin Fungus",
+      "text": "Whenever Slimefoot and Squee enters or attacks, create a 1/1 green Saproling creature token.\n{1}{B}{R}{G}, Sacrifice a Saproling: Return this card and up to one other target creature card from your graveyard to the battlefield. Activate only as a sorcery."
+    },
+    {
+      "name": "Bloodstained Mire",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Mountain card, put it onto the battlefield, then shuffle."
+    },
+    {
+      "name": "Blood Crypt",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Red"
+      ],
+      "manaValue": 0,
+      "type": "Land — Swamp Mountain",
+      "text": "({T}: Add {B} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped."
+    },
+    {
+      "name": "Raucous Theater",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Red"
+      ],
+      "manaValue": 0,
+      "type": "Land — Swamp Mountain",
+      "text": "({T}: Add {B} or {R}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)"
+    },
+    {
+      "name": "Verdant Catacombs",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Forest card, put it onto the battlefield, then shuffle."
+    },
+    {
+      "name": "Overgrown Tomb",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land — Swamp Forest",
+      "text": "({T}: Add {B} or {G}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped."
+    },
+    {
+      "name": "Underground Mortuary",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land — Swamp Forest",
+      "text": "({T}: Add {B} or {G}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)"
+    },
+    {
+      "name": "Wooded Foothills",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Forest card, put it onto the battlefield, then shuffle."
+    },
+    {
+      "name": "Stomping Ground",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Red",
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land — Mountain Forest",
+      "text": "({T}: Add {R} or {G}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped."
+    },
+    {
+      "name": "Commercial District",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Red",
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land — Mountain Forest",
+      "text": "({T}: Add {R} or {G}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)"
+    },
+    {
+      "name": "Ziatora's Proving Ground",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Red",
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land — Swamp Mountain Forest",
+      "text": "({T}: Add {B}, {R}, or {G}.)\nThis land enters tapped.\nCycling {3} ({3}, Discard this card: Draw a card.)"
+    },
+    {
+      "name": "Tarnished Citadel",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}: Add {C}.\n{T}: Add one mana of any color. This land deals 3 damage to you."
+    },
+    {
+      "name": "City of Brass",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "Whenever this land becomes tapped, it deals 1 damage to you.\n{T}: Add one mana of any color."
+    },
+    {
+      "name": "Starting Town",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land — Town",
+      "text": "This land enters tapped unless it's your first, second, or third turn of the game.\n{T}: Add {C}.\n{T}, Pay 1 life: Add one mana of any color."
+    },
+    {
+      "name": "Multiversal Passage",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.\nThis land is the chosen type."
+    },
+    {
+      "name": "Blazemire Verge",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Red"
+      ],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}: Add {B}.\n{T}: Add {R}. Activate only if you control a Swamp or a Mountain."
+    },
+    {
+      "name": "Thornspire Verge",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Red",
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}: Add {R}.\n{T}: Add {G}. Activate only if you control a Mountain or a Forest."
+    },
+    {
+      "name": "Wastewood Verge",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}: Add {G}.\n{T}: Add {B}. Activate only if you control a Swamp or a Forest."
+    },
+    {
+      "name": "Luxury Suite",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Red"
+      ],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {B} or {R}."
+    },
+    {
+      "name": "Undergrowth Stadium",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {B} or {G}."
+    },
+    {
+      "name": "Spire Garden",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Red",
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {R} or {G}."
+    },
+    {
+      "name": "Sulfurous Springs",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Red"
+      ],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}: Add {C}.\n{T}: Add {B} or {R}. This land deals 1 damage to you."
+    },
+    {
+      "name": "Llanowar Wastes",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}: Add {C}.\n{T}: Add {B} or {G}. This land deals 1 damage to you."
+    },
+    {
+      "name": "Karplusan Forest",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Red",
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}: Add {C}.\n{T}: Add {R} or {G}. This land deals 1 damage to you."
+    },
+    {
+      "name": "Command Tower",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}: Add one mana of any color in your commander's color identity."
+    },
+    {
+      "name": "Mount Doom",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black",
+        "Red"
+      ],
+      "manaValue": 0,
+      "type": "Legendary Land",
+      "text": "{T}, Pay 1 life: Add {B} or {R}.\n{1}{B}{R}, {T}: Mount Doom deals 1 damage to each opponent.\n{5}{B}{R}, {T}, Sacrifice Mount Doom and a legendary artifact: Choose up to two creatures, then destroy the rest. Activate only as a sorcery."
+    },
+    {
+      "name": "Urborg, Tomb of Yawgmoth",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Legendary Land",
+      "text": "Each land is a Swamp in addition to its other land types."
+    },
+    {
+      "name": "Yavimaya, Cradle of Growth",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Legendary Land",
+      "text": "Each land is a Forest in addition to its other land types."
+    },
+    {
+      "name": "Boseiju, Who Endures",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Legendary Land",
+      "text": "{T}: Add {G}.\nChannel — {1}{G}, Discard this card: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That player may search their library for a land card with a basic land type, put it onto the battlefield, then shuffle. This ability costs {1} less to activate for each legendary creature you control."
+    },
+    {
+      "name": "Susur Secundi, Void Altar",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 0,
+      "type": "Land — Planet",
+      "text": "This land enters tapped.\n{T}: Add {B}.\nStation (Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)\n12+ | {1}{B}, {T}, Pay 2 life, Sacrifice a creature: Draw cards equal to the sacrificed creature's power. Activate only as a sorcery."
+    },
+    {
+      "name": "Shifting Woodland",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "This land enters tapped unless you control a Forest.\n{T}: Add {G}.\nDelirium — {2}{G}{G}: This land becomes a copy of target permanent card in your graveyard until end of turn. Activate only if there are four or more card types among cards in your graveyard."
+    },
+    {
+      "name": "Gemstone Caverns",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Legendary Land",
+      "text": "If this card is in your opening hand and you're not the starting player, you may begin the game with Gemstone Caverns on the battlefield with a luck counter on it. If you do, exile a card from your hand.\n{T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color."
+    },
+    {
+      "name": "Phyrexian Tower",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 0,
+      "type": "Legendary Land",
+      "text": "{T}: Add {C}.\n{T}, Sacrifice a creature: Add {B}{B}."
+    },
+    {
+      "name": "Forest",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 0,
+      "type": "Basic Land — Forest",
+      "text": "({T}: Add {G}.)"
+    },
+    {
+      "name": "Mountain",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 0,
+      "type": "Basic Land — Mountain",
+      "text": "({T}: Add {R}.)"
+    },
+    {
+      "name": "Swamp",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 0,
+      "type": "Basic Land — Swamp",
+      "text": "({T}: Add {B}.)"
+    },
+    {
+      "name": "Prismatic Vista",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield, then shuffle."
+    },
+    {
+      "name": "Boggart Trawler // Boggart Bog",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 3,
+      "type": "Creature — Goblin",
+      "text": "Boggart Trawler: When this creature enters, exile target player's graveyard. | Boggart Bog: As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {B}."
+    },
+    {
+      "name": "Troll of Khazad-dûm",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 6,
+      "type": "Creature — Troll",
+      "text": "This creature can't be blocked except by three or more creatures.\nSwampcycling {1} ({1}, Discard this card: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle.)"
+    },
+    {
+      "name": "Oliphaunt",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 6,
+      "type": "Creature — Elephant",
+      "text": "Trample\nWhenever this creature attacks, another target creature you control gets +2/+0 and gains trample until end of turn.\nMountaincycling {1} ({1}, Discard this card: Search your library for a Mountain card, reveal it, put it into your hand, then shuffle.)"
+    },
+    {
+      "name": "Generous Ent",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 6,
+      "type": "Creature — Treefolk",
+      "text": "Reach\nWhen this creature enters, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\nForestcycling {1} ({1}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)"
+    },
+    {
+      "name": "Sol Ring",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 1,
+      "type": "Artifact",
+      "text": "{T}: Add {C}{C}."
+    },
+    {
+      "name": "Ignoble Hierarch",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Red",
+        "Green"
+      ],
+      "manaValue": 1,
+      "type": "Creature — Goblin Shaman",
+      "text": "Exalted (Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.)\n{T}: Add {B}, {R}, or {G}."
+    },
+    {
+      "name": "Birds of Paradise",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 1,
+      "type": "Creature — Bird",
+      "text": "Flying\n{T}: Add one mana of any color."
+    },
+    {
+      "name": "Deathrite Shaman",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green",
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Green"
+      ],
+      "manaValue": 1,
+      "type": "Creature — Elf Shaman",
+      "text": "{T}: Exile target land card from a graveyard. Add one mana of any color. (Activate only as an instant.)\n{B}, {T}: Exile target instant or sorcery card from a graveyard. Each opponent loses 2 life.\n{G}, {T}: Exile target creature card from a graveyard. You gain 2 life."
+    },
+    {
+      "name": "Delighted Halfling",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 1,
+      "type": "Creature — Citizen Halfling",
+      "text": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered."
+    },
+    {
+      "name": "Elves of Deep Shadow",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Green"
+      ],
+      "manaValue": 1,
+      "type": "Creature — Elf Druid",
+      "text": "{T}: Add {B}. This creature deals 1 damage to you."
+    },
+    {
+      "name": "Utopia Sprawl",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 1,
+      "type": "Enchantment — Aura",
+      "text": "Enchant Forest\nAs this Aura enters, choose a color.\nWhenever enchanted Forest is tapped for mana, its controller adds an additional one mana of the chosen color."
+    },
+    {
+      "name": "Wild Growth",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 1,
+      "type": "Enchantment — Aura",
+      "text": "Enchant land\nWhenever enchanted land is tapped for mana, its controller adds an additional {G}."
+    },
+    {
+      "name": "Village Rites",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 1,
+      "type": "Instant",
+      "text": "As an additional cost to cast this spell, sacrifice a creature.\nDraw two cards."
+    },
+    {
+      "name": "Skullclamp",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 1,
+      "type": "Artifact — Equipment",
+      "text": "Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}"
+    },
+    {
+      "name": "Carrion Feeder",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 1,
+      "type": "Creature — Zombie",
+      "text": "This creature can't block.\nSacrifice a creature: Put a +1/+1 counter on this creature."
+    },
+    {
+      "name": "Gravecrawler",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 1,
+      "type": "Creature — Zombie",
+      "text": "This creature can't block.\nYou may cast this card from your graveyard as long as you control a Zombie."
+    },
+    {
+      "name": "Forsaken Miner",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 1,
+      "type": "Creature — Skeleton Rogue",
+      "text": "This creature can't block.\nWhenever you commit a crime, you may pay {B}. If you do, return this card from your graveyard to the battlefield. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)"
+    },
+    {
+      "name": "Arcane Signet",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 2,
+      "type": "Artifact",
+      "text": "{T}: Add one mana of any color in your commander's color identity."
+    },
+    {
+      "name": "The Sackville-Bagginses",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 2,
+      "type": "Legendary Creature — Citizen Halfling",
+      "text": "When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.\nWhenever you sacrifice a token, target opponent loses 1 life."
+    },
+    {
+      "name": "Badgermole Cub",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 2,
+      "type": "Creature — Mole Badger",
+      "text": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}."
+    },
+    {
+      "name": "Goblin Bombardment",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 2,
+      "type": "Enchantment",
+      "text": "Sacrifice a creature: This enchantment deals 1 damage to any target."
+    },
+    {
+      "name": "Altar of Dementia",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 2,
+      "type": "Artifact",
+      "text": "Sacrifice a creature: Target player mills cards equal to the sacrificed creature's power."
+    },
+    {
+      "name": "Abrupt Decay",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green",
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Green"
+      ],
+      "manaValue": 2,
+      "type": "Instant",
+      "text": "This spell can't be countered.\nDestroy target nonland permanent with mana value 3 or less."
+    },
+    {
+      "name": "The Meathook Massacre",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 2,
+      "type": "Legendary Enchantment",
+      "text": "When The Meathook Massacre enters, each creature gets -X/-X until end of turn.\nWhenever a creature you control dies, each opponent loses 1 life.\nWhenever a creature an opponent controls dies, you gain 1 life."
+    },
+    {
+      "name": "Blood Artist",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 2,
+      "type": "Creature — Vampire",
+      "text": "Whenever this creature or another creature dies, target player loses 1 life and you gain 1 life."
+    },
+    {
+      "name": "Animate Dead",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 2,
+      "type": "Enchantment — Aura",
+      "text": "Enchant creature card in a graveyard\nWhen this Aura enters, if it's on the battlefield, it loses \"enchant creature card in a graveyard\" and gains \"enchant creature put onto the battlefield with this Aura.\" Return enchanted creature card to the battlefield under your control and attach this Aura to it. When this Aura leaves the battlefield, that creature's controller sacrifices it.\nEnchanted creature gets -1/-0."
+    },
+    {
+      "name": "Goblin Recruiter",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 2,
+      "type": "Creature — Goblin",
+      "text": "When this creature enters, search your library for any number of Goblin cards, reveal them, then shuffle and put those cards on top in any order."
+    },
+    {
+      "name": "Mogg War Marshal",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 2,
+      "type": "Creature — Goblin Warrior",
+      "text": "Echo {1}{R} (At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)\nWhen this creature enters or dies, create a 1/1 red Goblin creature token."
+    },
+    {
+      "name": "Undercellar Myconid",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 3,
+      "type": "Creature — Fungus",
+      "text": "Whenever this creature enters or dies, create a 1/1 green Saproling creature token.\n{T}: Add one mana of any color."
+    },
+    {
+      "name": "Phyrexian Altar",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 3,
+      "type": "Artifact",
+      "text": "Sacrifice a creature: Add one mana of any color."
+    },
+    {
+      "name": "Warren Soultrader",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 3,
+      "type": "Creature — Wizard Goblin Zombie",
+      "text": "Pay 1 life, Sacrifice another creature: Create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")"
+    },
+    {
+      "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 3,
+      "type": "Legendary Creature — Human Soldier Avatar",
+      "text": "Sephiroth, Fabled SOLDIER: Whenever Sephiroth enters or attacks, you may sacrifice another creature. If you do, draw a card.\nWhenever another creature dies, target opponent loses 1 life and you gain 1 life. If this is the fourth time this ability has resolved this turn, transform Sephiroth. | Sephiroth, One-Winged Angel: Flying\nSuper Nova — As this creature transforms into Sephiroth, One-Winged Angel, you get an emblem with \"Whenever a creature dies, target opponent loses 1 life and you gain 1 life.\"\nWhenever Sephiroth attacks, you may sacrifice any number of other creatures. If you do, draw that many cards."
+    },
+    {
+      "name": "Grist, the Hunger Tide",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green",
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Green"
+      ],
+      "manaValue": 3,
+      "type": "Legendary Planeswalker — Grist",
+      "text": "As long as Grist isn't on the battlefield, it's a 1/1 Insect creature in addition to its other types.\n+1: Create a 1/1 black and green Insect creature token, then mill a card. If an Insect card was milled this way, put a loyalty counter on Grist and repeat this process.\n−2: You may sacrifice a creature. When you do, destroy target creature or planeswalker.\n−5: Each opponent loses life equal to the number of creature cards in your graveyard."
+    },
+    {
+      "name": "Formidable Speaker",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 3,
+      "type": "Creature — Elf Druid",
+      "text": "When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle.\n{1}, {T}: Untap another target permanent."
+    },
+    {
+      "name": "Eldritch Evolution",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 3,
+      "type": "Sorcery",
+      "text": "As an additional cost to cast this spell, sacrifice a creature.\nSearch your library for a creature card with mana value X or less, where X is 2 plus the sacrificed creature's mana value. Put that card onto the battlefield, then shuffle. Exile Eldritch Evolution."
+    },
+    {
+      "name": "Goblin Matron",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 3,
+      "type": "Creature — Goblin",
+      "text": "When this creature enters, you may search your library for a Goblin card, reveal that card, put it into your hand, then shuffle."
+    },
+    {
+      "name": "Food Chain",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 3,
+      "type": "Enchantment",
+      "text": "Exile a creature you control: Add X mana of any one color, where X is 1 plus the exiled creature's mana value. Spend this mana only to cast creature spells."
+    },
+    {
+      "name": "Squee, the Immortal",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 3,
+      "type": "Legendary Creature — Goblin",
+      "text": "You may cast this card from your graveyard or from exile."
+    },
+    {
+      "name": "Pia, Aether Ascetic",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 3,
+      "type": "Legendary Creature — Human Druid",
+      "text": "When Pia enters, you may discard a card. If you do, search your library for an enchantment card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "name": "Birthing Pod",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 4,
+      "type": "Artifact",
+      "text": "({G/P} can be paid with either {G} or 2 life.)\n{1}{G/P}, {T}, Sacrifice a creature: Search your library for a creature card with mana value equal to 1 plus the sacrificed creature's mana value, put that card onto the battlefield, then shuffle. Activate only as a sorcery."
+    },
+    {
+      "name": "Pitiless Plunderer",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 4,
+      "type": "Creature — Human Pirate",
+      "text": "Whenever another creature you control dies, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")"
+    },
+    {
+      "name": "Yawgmoth, Thran Physician",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 4,
+      "type": "Legendary Creature — Human Cleric",
+      "text": "Protection from Humans\nPay 1 life, Sacrifice another creature: Put a -1/-1 counter on up to one target creature and draw a card.\n{B}{B}, Discard a card: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)"
+    },
+    {
+      "name": "Natural Order",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 4,
+      "type": "Sorcery",
+      "text": "As an additional cost to cast this spell, sacrifice a green creature.\nSearch your library for a green creature card, put it onto the battlefield, then shuffle."
+    },
+    {
+      "name": "Sling-Gang Lieutenant",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 4,
+      "type": "Creature — Goblin",
+      "text": "When this creature enters, create two 1/1 red Goblin creature tokens.\nSacrifice a Goblin: Target player loses 1 life and you gain 1 life."
+    },
+    {
+      "name": "Deadpool, Trading Card",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Red",
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Red"
+      ],
+      "manaValue": 4,
+      "type": "Legendary Creature — Mutant Mercenary Hero",
+      "text": "As Deadpool enters, you may exchange his text box and another creature's.\nAt the beginning of your upkeep, you lose 3 life.\n{3}, Sacrifice this creature: Each other player draws a card."
+    },
+    {
+      "name": "The One Ring",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 4,
+      "type": "Legendary Artifact",
+      "text": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring."
+    },
+    {
+      "name": "Khan, Vengeful Heart",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 4,
+      "type": "Legendary Creature — Human Warrior",
+      "text": "When Khan enters, you may sacrifice another creature or artifact. If you do, draw two cards.\nYou may cast this card from exile."
+    },
+    {
+      "name": "Korvold, Fae-Cursed King",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green",
+        "Red",
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Red",
+        "Green"
+      ],
+      "manaValue": 5,
+      "type": "Legendary Creature — Dragon Noble",
+      "text": "Flying\nWhenever Korvold enters or attacks, sacrifice another permanent.\nWhenever you sacrifice a permanent, put a +1/+1 counter on Korvold and draw a card."
+    },
+    {
+      "name": "Doctor Doom",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 6,
+      "type": "Legendary Creature — Human Scientist Villain",
+      "text": "When Doctor Doom enters, create two 3/3 colorless Robot Villain artifact creature tokens named Doombot.\nAs long as you control an artifact creature or a Plan, Doctor Doom has indestructible.\nAt the beginning of your end step, you draw a card and lose 1 life."
+    },
+    {
+      "name": "Protean Hulk",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 7,
+      "type": "Creature — Beast",
+      "text": "When this creature dies, search your library for any number of creature cards with total mana value 6 or less, put them onto the battlefield, then shuffle."
+    },
+    {
+      "name": "Chthonian Nightmare",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 2,
+      "type": "Enchantment",
+      "text": "When this enchantment enters, you get {E}{E}{E} (three energy counters).\nPay X {E}, Sacrifice a creature, Return this enchantment to its owner's hand: Return target creature card with mana value X from your graveyard to the battlefield. Activate only as a sorcery."
+    },
+    {
+      "name": "The Soul Stone",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 2,
+      "type": "Legendary Artifact — Infinity Stone",
+      "text": "Indestructible\n{T}: Add {B}.\n{6}{B}, {T}, Exile a creature you control: Harness The Soul Stone. (Once harnessed, its ∞ ability is active.)\n∞ — At the beginning of your upkeep, return target creature card from your graveyard to the battlefield."
+    },
+    {
+      "name": "Cauldron of Essence",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Green",
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Green"
+      ],
+      "manaValue": 3,
+      "type": "Artifact",
+      "text": "Whenever a creature you control dies, each opponent loses 1 life and you gain 1 life.\n{1}{B}{G}, {T}, Sacrifice a creature: Return target creature card from your graveyard to the battlefield. Activate only as a sorcery."
+    },
+    {
+      "name": "Beseech the Mirror",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 4,
+      "type": "Sorcery",
+      "text": "Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)\nSearch your library for a card, exile it face down, then shuffle. If this spell was bargained, you may cast the exiled card without paying its mana cost if that spell's mana value is 4 or less. Put the exiled card into your hand if it wasn't cast this way."
+    },
+    {
+      "name": "Orcish Bowmasters",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 2,
+      "type": "Creature — Archer Orc",
+      "text": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1."
+    },
+    {
+      "name": "Chatterfang, Squirrel General",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Green"
+      ],
+      "manaValue": 3,
+      "type": "Legendary Creature — Warrior Squirrel",
+      "text": "Forestwalk (This creature can't be blocked as long as defending player controls a Forest.)\nIf one or more tokens would be created under your control, those tokens plus that many 1/1 green Squirrel creature tokens are created instead.\n{B}, Sacrifice X Squirrels: Target creature gets +X/-X until end of turn."
+    },
+    {
+      "name": "Faithless Looting",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 1,
+      "type": "Sorcery",
+      "text": "Draw two cards, then discard two cards.\nFlashback {2}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)"
+    },
+    {
+      "name": "Artifact Mutation",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Green",
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red",
+        "Green"
+      ],
+      "manaValue": 2,
+      "type": "Instant",
+      "text": "Destroy target artifact. It can't be regenerated. Create X 1/1 green Saproling creature tokens, where X is that artifact's mana value."
+    },
+    {
+      "name": "General Kreat, the Boltbringer",
+      "quantity": 1,
+      "board": "commander",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 3,
+      "type": "Legendary Creature — Goblin Soldier",
+      "text": "Whenever one or more Goblins you control attack, create a 1/1 red Goblin creature token that's tapped and attacking.\nWhenever another creature you control enters, General Kreat deals 1 damage to each opponent."
+    },
+    {
+      "name": "Assassin's Trophy",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Green",
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Green"
+      ],
+      "manaValue": 2,
+      "type": "Instant",
+      "text": "Destroy target permanent an opponent controls. Its controller may search their library for a basic land card, put it onto the battlefield, then shuffle."
+    },
+    {
+      "name": "Entomb",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 1,
+      "type": "Instant",
+      "text": "Search your library for a card, put that card into your graveyard, then shuffle."
+    },
+    {
+      "name": "Sprouting Thrinax",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Green",
+        "Red",
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black",
+        "Red",
+        "Green"
+      ],
+      "manaValue": 3,
+      "type": "Creature — Lizard",
+      "text": "When this creature dies, create three 1/1 green Saproling creature tokens."
+    },
+    {
+      "name": "Reanimate",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 1,
+      "type": "Sorcery",
+      "text": "Put target creature card from a graveyard onto the battlefield under your control. You lose life equal to that card's mana value."
+    }
+  ]
+}
