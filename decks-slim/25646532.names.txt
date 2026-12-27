@@ -7,11 +7,9 @@ Bandit's Talent
 Boggart Trawler // Boggart Bog
 Bojuka Bog
 Bottomless Pit
-Containment Construct
 Court of Ambition
 Crypt Ghast
 Dark Ritual
-Dauthi Voidwalker
 Defile
 Delirium Skeins
 Elderfang Disciple
@@ -71,5 +69,7 @@ Mindcrank
 Commander's Sphere
 Arterial Flow
 Geier Reach Sanitarium
+Toxic Deluge
+Withered Wretch
 Damnation
 Hopeless Nightmare

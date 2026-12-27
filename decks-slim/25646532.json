@@ -133,16 +133,6 @@
       "text": "At the beginning of each player's upkeep, that player discards a card at random."
     },
     {
-      "name": "Containment Construct",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [],
-      "manaValue": 2,
-      "type": "Creature Artifact — Construct",
-      "text": "Whenever you discard a card, you may exile that card from your graveyard. If you do, you may play that card this turn."
-    },
-    {
       "name": "Court of Ambition",
       "quantity": 1,
       "board": "main",
@@ -183,20 +173,6 @@
       "manaValue": 1,
       "type": "Instant",
       "text": "Add {B}{B}{B}."
-    },
-    {
-      "name": "Dauthi Voidwalker",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 2,
-      "type": "Creature — Rogue Dauthi",
-      "text": "Shadow (This creature can block or be blocked by only creatures with shadow.)\nIf a card would be put into an opponent's graveyard from anywhere, instead exile it with a void counter on it.\n{T}, Sacrifice this creature: Choose an exiled card an opponent owns with a void counter on it. You may play it this turn without paying its mana cost."
     },
     {
       "name": "Defile",
@@ -967,6 +943,34 @@
       "manaValue": 0,
       "type": "Legendary Land",
       "text": "{T}: Add {C}.\n{2}, {T}: Each player draws a card, then discards a card."
+    },
+    {
+      "name": "Toxic Deluge",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 3,
+      "type": "Sorcery",
+      "text": "As an additional cost to cast this spell, pay X life.\nAll creatures get -X/-X until end of turn."
+    },
+    {
+      "name": "Withered Wretch",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 2,
+      "type": "Creature — Cleric Zombie",
+      "text": "{1}: Exile target card from a graveyard."
     },
     {
       "name": "Damnation",
