@@ -46,7 +46,6 @@ Tempt with Bunnies
 The Battle of Bywater
 Dusk // Dawn
 Raise the Past
-Fell the Mighty
 Skullclamp
 Sol Ring
 Arcane Signet
@@ -82,3 +81,4 @@ Spectator Seating
 Sunbillow Verge
 Sundown Pass
 Temple of Triumph
+Village Bell-Ringer

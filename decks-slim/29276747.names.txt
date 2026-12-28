@@ -45,7 +45,6 @@ Mechtitan Core
 Mind Stone
 Swiftfoot Boots
 Thought Vessel
-Crown of Gondor
 Nuka-Cola Vending Machine
 Spectral Searchlight
 Heart-Shaped Herb
@@ -87,3 +86,4 @@ Urza's Tower
 War Room
 Wastes
 Zhalfirin Void
+Tezzeret, Cruel Captain

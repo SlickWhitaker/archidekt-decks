@@ -43,7 +43,6 @@ Nature's Lore
 Nuclear Fallout
 Rampant Growth
 Cultivate
-Casualties of War
 Sol Ring
 Arcane Signet
 Mesmeric Orb
@@ -88,3 +87,4 @@ Temple of Mystery
 Viridescent Bog
 Woodland Cemetery
 The Wise Mothman
+Bruvac the Grandiloquent

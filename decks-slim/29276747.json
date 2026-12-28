@@ -485,16 +485,6 @@
       "text": "You have no maximum hand size.\n{T}: Add {C}."
     },
     {
-      "name": "Crown of Gondor",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [],
-      "manaValue": 3,
-      "type": "Legendary Artifact — Equipment",
-      "text": "Equipped creature gets +1/+1 for each creature you control.\nWhen a legendary creature you control enters, if there is no monarch, you become the monarch.\nEquip {4}. This ability costs {3} less to activate if you're the monarch."
-    },
-    {
       "name": "Nuka-Cola Vending Machine",
       "quantity": 1,
       "board": "main",
@@ -903,6 +893,16 @@
       "manaValue": 0,
       "type": "Land",
       "text": "When this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {C}."
+    },
+    {
+      "name": "Tezzeret, Cruel Captain",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 3,
+      "type": "Legendary Planeswalker — Tezzeret",
+      "text": "Whenever an artifact you control enters, put a loyalty counter on Tezzeret.\n0: Untap target artifact or creature. If it's an artifact creature, put a +1/+1 counter on it.\n−3: Search your library for an artifact card with mana value 1 or less, reveal it, put it into your hand, then shuffle.\n−7: You get an emblem with \"At the beginning of combat on your turn, put three +1/+1 counters on target artifact you control. If it's not a creature, it becomes a 0/0 Robot artifact creature.\""
     }
   ]
 }

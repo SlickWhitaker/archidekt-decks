@@ -694,20 +694,6 @@
       "text": "Return all creature cards with mana value 2 or less from your graveyard to the battlefield."
     },
     {
-      "name": "Fell the Mighty",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "White"
-      ],
-      "colorIdentity": [
-        "White"
-      ],
-      "manaValue": 5,
-      "type": "Sorcery",
-      "text": "Destroy all creatures with power greater than target creature's power."
-    },
-    {
       "name": "Skullclamp",
       "quantity": 1,
       "board": "main",
@@ -1134,6 +1120,20 @@
       "manaValue": 0,
       "type": "Land",
       "text": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {R} or {W}."
+    },
+    {
+      "name": "Village Bell-Ringer",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "White"
+      ],
+      "colorIdentity": [
+        "White"
+      ],
+      "manaValue": 3,
+      "type": "Creature — Human Scout",
+      "text": "Flash (You may cast this spell any time you could cast an instant.)\nWhen this creature enters, untap all creatures you control."
     }
   ]
 }

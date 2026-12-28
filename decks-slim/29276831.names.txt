@@ -34,7 +34,6 @@ Callous Dismissal
 Exsanguinate
 Risky Shortcut
 Toxic Deluge
-Vindicate
 Circle of Power
 Irenicus's Vile Duplication
 Syphon Mind
@@ -89,3 +88,4 @@ Swamp
 Underground River
 Watery Grave
 Y'shtola, Night's Blessed
+Demonic Tutor

@@ -547,22 +547,6 @@
       "text": "As an additional cost to cast this spell, pay X life.\nAll creatures get -X/-X until end of turn."
     },
     {
-      "name": "Vindicate",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "White",
-        "Black"
-      ],
-      "colorIdentity": [
-        "White",
-        "Black"
-      ],
-      "manaValue": 3,
-      "type": "Sorcery",
-      "text": "Destroy target permanent."
-    },
-    {
       "name": "Circle of Power",
       "quantity": 1,
       "board": "main",
@@ -1248,6 +1232,20 @@
       "manaValue": 4,
       "type": "Legendary Creature — Cat Warlock",
       "text": "Vigilance\nAt the beginning of each end step, if a player lost 4 or more life this turn, you draw a card.\nWhenever you cast a noncreature spell with mana value 3 or greater, Y'shtola deals 2 damage to each opponent and you gain 2 life."
+    },
+    {
+      "name": "Demonic Tutor",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 2,
+      "type": "Sorcery",
+      "text": "Search your library for a card, put that card into your hand, then shuffle."
     }
   ]
 }
