@@ -67,7 +67,6 @@ Polluted Delta
 Rakdos Charm
 Rakdos Signet
 Reliquary Tower
-Royal Assassin
 Ruinous Ultimatum
 Sacred Foundry
 Savai Triome
@@ -92,3 +91,4 @@ Vault of Champions
 Windborn Muse
 Windswept Heath
 Xantcha, Sleeper Agent
+Repercussion

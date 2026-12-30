@@ -951,20 +951,6 @@
       "text": "You have no maximum hand size.\n{T}: Add {C}."
     },
     {
-      "name": "Royal Assassin",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 3,
-      "type": "Creature — Human Assassin",
-      "text": "{T}: Destroy target tapped creature."
-    },
-    {
       "name": "Ruinous Ultimatum",
       "quantity": 1,
       "board": "main",
@@ -1284,6 +1270,20 @@
       "manaValue": 3,
       "type": "Legendary Creature — Minion Phyrexian",
       "text": "Xantcha enters under the control of an opponent of your choice.\nXantcha attacks each combat if able and can't attack its owner or planeswalkers its owner controls.\n{3}: Xantcha's controller loses 2 life and you draw a card. Any player may activate this ability."
+    },
+    {
+      "name": "Repercussion",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 3,
+      "type": "Enchantment",
+      "text": "Whenever a creature is dealt damage, this enchantment deals that much damage to that creature's controller."
     }
   ]
 }
