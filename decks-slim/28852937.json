@@ -52,16 +52,6 @@
       "text": "{T}: Add one mana of any color in your commander's color identity."
     },
     {
-      "name": "Arid Mesa",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [],
-      "manaValue": 0,
-      "type": "Land",
-      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Plains card, put it onto the battlefield, then shuffle."
-    },
-    {
       "name": "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
       "quantity": 1,
       "board": "main",
@@ -479,18 +469,6 @@
       "manaValue": 3,
       "type": "Creature — Human Advisor",
       "text": "When this creature enters, search your library for a creature card with power 2 or less, reveal it, put it into your hand, then shuffle."
-    },
-    {
-      "name": "Island",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [
-        "Blue"
-      ],
-      "manaValue": 0,
-      "type": "Basic Land — Island",
-      "text": "({T}: Add {U}.)"
     },
     {
       "name": "Isochron Scepter",
@@ -1159,16 +1137,6 @@
       "text": "Each player discards their hand, then draws cards equal to the greatest number of cards a player discarded this way."
     },
     {
-      "name": "Wooded Foothills",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [],
-      "manaValue": 0,
-      "type": "Land",
-      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Forest card, put it onto the battlefield, then shuffle."
-    },
-    {
       "name": "Vivi Ornitier",
       "quantity": 1,
       "board": "commander",
@@ -1298,6 +1266,31 @@
       "manaValue": 0,
       "type": "Land",
       "text": "This land enters tapped unless you control an Island or a Mountain.\n{T}: Add {U} or {R}."
+    },
+    {
+      "name": "Island",
+      "quantity": 2,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [
+        "Blue"
+      ],
+      "manaValue": 0,
+      "type": "Basic Land — Island",
+      "text": "({T}: Add {U}.)"
+    },
+    {
+      "name": "Riverglide Pathway // Lavaglide Pathway",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [
+        "Blue",
+        "Red"
+      ],
+      "manaValue": 0,
+      "type": "Land",
+      "text": "Riverglide Pathway: {T}: Add {U}. | Lavaglide Pathway: {T}: Add {R}."
     }
   ]
 }

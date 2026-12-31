@@ -1,7 +1,6 @@
 An Offer You Can't Refuse
 Ancient Tomb
 Arcane Signet
-Arid Mesa
 Birgi, God of Storytelling // Harnfel, Horn of Bounty
 Bloodstained Mire
 Borne Upon a Wind
@@ -34,7 +33,6 @@ Gut Shot
 Harmonic Prodigy
 Hullbreaker Horror
 Imperial Recruiter
-Island
 Isochron Scepter
 Jeska's Will
 Jeweled Amulet
@@ -87,7 +85,6 @@ Virtue of Courage // Embereth Blaze
 Wild Ride
 Will of the Jeskai
 Windfall
-Wooded Foothills
 Vivi Ornitier
 Echo of Eons
 Spirebluff Canal
@@ -98,3 +95,5 @@ Desperate Ritual
 Mind Stone
 Izzet Signet
 Sulfur Falls
+Island
+Riverglide Pathway // Lavaglide Pathway
