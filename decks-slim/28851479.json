@@ -425,16 +425,6 @@
       "text": "Whenever a creature you control enters, you may destroy target artifact or enchantment."
     },
     {
-      "name": "Coat of Arms",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [],
-      "manaValue": 5,
-      "type": "Artifact",
-      "text": "Each creature gets +1/+1 for each other creature on the battlefield that shares at least one creature type with it. (For example, if two Goblin Warriors and a Goblin Shaman are on the battlefield, each gets +2/+2.)"
-    },
-    {
       "name": "Eladamri's Call",
       "quantity": 1,
       "board": "main",
@@ -1262,6 +1252,20 @@
       "manaValue": 0,
       "type": "Land",
       "text": "{T}: Add {C}.\n{T}: Add {G} or {W}. This land deals 1 damage to you."
+    },
+    {
+      "name": "Rising of the Day",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 3,
+      "type": "Enchantment",
+      "text": "Creatures you control have haste.\nLegendary creatures you control get +1/+0."
     },
     {
       "name": "Battlefield Forge",

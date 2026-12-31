@@ -29,7 +29,6 @@ Ancient Tomb
 Anointed Procession
 Arcane Signet
 Aura Shards
-Coat of Arms
 Eladamri's Call
 Feline Sovereign
 Jetmir's Garden
@@ -92,6 +91,7 @@ Kaheera, the Orphanguard
 Plains
 Clifftop Retreat
 Brushland
+Rising of the Day
 Battlefield Forge
 Overgrown Farmland
 Canopy Vista
