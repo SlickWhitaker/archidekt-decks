@@ -22,7 +22,6 @@ Comet, Stellar Pup
 Command Tower
 Component Pouch
 Contraband Livestock
-Cyberman Patrol
 Deadly Dispute
 Deadly Rollick
 Deflecting Swat
@@ -96,3 +95,4 @@ Talisman of Conviction
 Caves of Koilos
 Talisman of Hierarchy
 Unexpected Windfall
+Universal Automaton

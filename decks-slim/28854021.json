@@ -312,16 +312,6 @@
       "text": "Exile target creature, then roll a d20.\n1—9 | Its controller creates a 4/4 green Ox creature token.\n10—19 | Its controller creates a 2/2 green Boar creature token.\n20 | Its controller creates a 0/1 white Goat creature token."
     },
     {
-      "name": "Cyberman Patrol",
-      "quantity": 1,
-      "board": "main",
-      "colors": [],
-      "colorIdentity": [],
-      "manaValue": 2,
-      "type": "Creature Artifact — Cyberman",
-      "text": "Artifact creatures you control have afflict 3. (Whenever a creature with afflict 3 becomes blocked, defending player loses 3 life.)"
-    },
-    {
       "name": "Deadly Dispute",
       "quantity": 1,
       "board": "main",
@@ -1251,6 +1241,16 @@
       "manaValue": 4,
       "type": "Instant",
       "text": "As an additional cost to cast this spell, discard a card.\nDraw two cards and create two Treasure tokens. (They're artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")"
+    },
+    {
+      "name": "Universal Automaton",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 1,
+      "type": "Creature Artifact — Shapeshifter",
+      "text": "Changeling (This card is every creature type.)"
     }
   ]
 }
