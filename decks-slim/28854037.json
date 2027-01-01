@@ -955,9 +955,9 @@
       "quantity": 1,
       "board": "main",
       "colors": [
-        "White",
         "Red",
-        "Black"
+        "Black",
+        "White"
       ],
       "colorIdentity": [
         "White",
