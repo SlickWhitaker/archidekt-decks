@@ -54,7 +54,6 @@ Krark-Clan Ironworks
 Mystic Forge
 Thran Dynamo
 Unwinding Clock
-Coat of Arms
 Eldrazi Monument
 Forsaken Monument
 The Eternity Elevator
@@ -86,4 +85,5 @@ Urza's Tower
 War Room
 Wastes
 Zhalfirin Void
+Animation Module
 Tezzeret, Cruel Captain

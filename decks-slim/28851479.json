@@ -1028,20 +1028,6 @@
       "text": "Destroy target permanent. Its controller creates a 3/3 green Beast creature token."
     },
     {
-      "name": "Beastmaster Ascension",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Green"
-      ],
-      "colorIdentity": [
-        "Green"
-      ],
-      "manaValue": 3,
-      "type": "Enchantment",
-      "text": "Whenever a creature you control attacks, you may put a quest counter on this enchantment.\nAs long as this enchantment has seven or more quest counters on it, creatures you control get +5/+5."
-    },
-    {
       "name": "Boseiju, Who Endures",
       "quantity": 1,
       "board": "main",
@@ -1305,6 +1291,18 @@
       "manaValue": 0,
       "type": "Land — Plains Forest",
       "text": "({T}: Add {G} or {W}.)\nThis land enters tapped unless you control two or more basic lands."
+    },
+    {
+      "name": "Basking Broodscale",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [
+        "Green"
+      ],
+      "manaValue": 2,
+      "type": "Creature — Lizard Eldrazi",
+      "text": "Devoid (This card has no color.)\n{1}{G}: Adapt 1. (If this creature has no +1/+1 counters on it, put a +1/+1 counter on it.)\nWhenever one or more +1/+1 counters are put on this creature, you may create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\""
     }
   ]
 }
