@@ -23,7 +23,6 @@ Wooded Foothills
 Worldly Tutor
 Yavimaya, Cradle of Growth
 Rin and Seri, Inseparable
-Ajani, Strength of the Pride
 Alms Collector
 Ancient Tomb
 Anointed Procession
@@ -95,3 +94,4 @@ Battlefield Forge
 Overgrown Farmland
 Canopy Vista
 Basking Broodscale
+Tooth and Claw

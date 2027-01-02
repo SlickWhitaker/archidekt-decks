@@ -1009,20 +1009,6 @@
       "text": "({T}: Add {W} or {B}.)"
     },
     {
-      "name": "Selfless Squire",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "White"
-      ],
-      "colorIdentity": [
-        "White"
-      ],
-      "manaValue": 4,
-      "type": "Creature — Human Soldier",
-      "text": "Flash\nWhen this creature enters, prevent all damage that would be dealt to you this turn.\nWhenever damage that would be dealt to you is prevented, put that many +1/+1 counters on this creature."
-    },
-    {
       "name": "Sheoldred, the Apocalypse",
       "quantity": 1,
       "board": "main",
@@ -1270,6 +1256,20 @@
       "manaValue": 3,
       "type": "Legendary Creature — Minion Phyrexian",
       "text": "Xantcha enters under the control of an opponent of your choice.\nXantcha attacks each combat if able and can't attack its owner or planeswalkers its owner controls.\n{3}: Xantcha's controller loses 2 life and you draw a card. Any player may activate this ability."
+    },
+    {
+      "name": "Pariah",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "White"
+      ],
+      "colorIdentity": [
+        "White"
+      ],
+      "manaValue": 3,
+      "type": "Enchantment — Aura",
+      "text": "Enchant creature\nAll damage that would be dealt to you is dealt to enchanted creature instead."
     },
     {
       "name": "Repercussion",

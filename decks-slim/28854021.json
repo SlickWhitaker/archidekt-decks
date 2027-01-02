@@ -1229,20 +1229,6 @@
       "text": "{T}: Add {C}.\n{T}: Add {W} or {B}. This artifact deals 1 damage to you."
     },
     {
-      "name": "Unexpected Windfall",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Red"
-      ],
-      "colorIdentity": [
-        "Red"
-      ],
-      "manaValue": 4,
-      "type": "Instant",
-      "text": "As an additional cost to cast this spell, discard a card.\nDraw two cards and create two Treasure tokens. (They're artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")"
-    },
-    {
       "name": "Universal Automaton",
       "quantity": 1,
       "board": "main",
@@ -1251,6 +1237,16 @@
       "manaValue": 1,
       "type": "Creature Artifact — Shapeshifter",
       "text": "Changeling (This card is every creature type.)"
+    },
+    {
+      "name": "Liquimetal Torque",
+      "quantity": 1,
+      "board": "main",
+      "colors": [],
+      "colorIdentity": [],
+      "manaValue": 2,
+      "type": "Artifact",
+      "text": "{T}: Add {C}.\n{T}: Target nonland permanent becomes an artifact in addition to its other types until end of turn."
     }
   ]
 }

@@ -88,7 +88,6 @@ Cauldron of Essence
 Beseech the Mirror
 Orcish Bowmasters
 Chatterfang, Squirrel General
-Faithless Looting
 Artifact Mutation
 General Kreat, the Boltbringer
 Assassin's Trophy
@@ -98,3 +97,4 @@ Reanimate
 Golgari Germination
 Demonic Tutor
 Goblin Engineer
+Buried Alive

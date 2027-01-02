@@ -876,22 +876,6 @@
       "text": "If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead."
     },
     {
-      "name": "Assemble the Legion",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "White",
-        "Red"
-      ],
-      "colorIdentity": [
-        "White",
-        "Red"
-      ],
-      "manaValue": 5,
-      "type": "Enchantment",
-      "text": "At the beginning of your upkeep, put a muster counter on this enchantment. Then create a 1/1 red and white Soldier creature token with haste for each muster counter on this enchantment."
-    },
-    {
       "name": "City on Fire",
       "quantity": 1,
       "board": "main",
@@ -1134,6 +1118,20 @@
       "manaValue": 3,
       "type": "Creature — Human Scout",
       "text": "Flash (You may cast this spell any time you could cast an instant.)\nWhen this creature enters, untap all creatures you control."
+    },
+    {
+      "name": "Kiki-Jiki, Mirror Breaker",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 5,
+      "type": "Legendary Creature — Goblin Shaman",
+      "text": "Haste\n{T}: Create a token that's a copy of target nonlegendary creature you control, except it has haste. Sacrifice it at the beginning of the next end step."
     }
   ]
 }

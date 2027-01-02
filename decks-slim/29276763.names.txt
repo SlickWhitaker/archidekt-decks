@@ -61,7 +61,6 @@ Impact Tremors
 Tocasia's Welcome
 Windcrag Siege
 Anointed Procession
-Assemble the Legion
 City on Fire
 Access Tunnel
 Arid Mesa
@@ -82,3 +81,4 @@ Sunbillow Verge
 Sundown Pass
 Temple of Triumph
 Village Bell-Ringer
+Kiki-Jiki, Mirror Breaker

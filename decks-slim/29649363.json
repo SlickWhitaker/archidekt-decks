@@ -86,7 +86,6 @@
     "Beseech the Mirror",
     "Orcish Bowmasters",
     "Chatterfang, Squirrel General",
-    "Faithless Looting",
     "Artifact Mutation",
     "General Kreat, the Boltbringer"
   ],
@@ -96,8 +95,8 @@
     "Red"
   ],
   "counts": {
-    "main": 14,
-    "commander": 86,
+    "main": 15,
+    "commander": 85,
     "maybeboard": 0,
     "sideboard": 0,
     "total": 100
@@ -1282,20 +1281,6 @@
       "text": "Forestwalk (This creature can't be blocked as long as defending player controls a Forest.)\nIf one or more tokens would be created under your control, those tokens plus that many 1/1 green Squirrel creature tokens are created instead.\n{B}, Sacrifice X Squirrels: Target creature gets +X/-X until end of turn."
     },
     {
-      "name": "Faithless Looting",
-      "quantity": 1,
-      "board": "commander",
-      "colors": [
-        "Red"
-      ],
-      "colorIdentity": [
-        "Red"
-      ],
-      "manaValue": 1,
-      "type": "Sorcery",
-      "text": "Draw two cards, then discard two cards.\nFlashback {2}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)"
-    },
-    {
       "name": "Artifact Mutation",
       "quantity": 1,
       "board": "commander",
@@ -1430,6 +1415,20 @@
       "manaValue": 2,
       "type": "Creature — Goblin Artificer",
       "text": "When this creature enters, you may search your library for an artifact card, put it into your graveyard, then shuffle.\n{R}, {T}, Sacrifice an artifact: Return target artifact card with mana value 3 or less from your graveyard to the battlefield."
+    },
+    {
+      "name": "Buried Alive",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Black"
+      ],
+      "colorIdentity": [
+        "Black"
+      ],
+      "manaValue": 3,
+      "type": "Sorcery",
+      "text": "Search your library for up to three creature cards, put them into your graveyard, then shuffle."
     }
   ]
 }

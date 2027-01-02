@@ -86,7 +86,6 @@
     "Beseech the Mirror",
     "Orcish Bowmasters",
     "Chatterfang, Squirrel General",
-    "Faithless Looting",
     "Artifact Mutation",
     "General Kreat, the Boltbringer"
   ],
@@ -96,8 +95,8 @@
     "Red"
   ],
   "counts": {
-    "main": 14,
-    "commander": 86,
+    "main": 15,
+    "commander": 85,
     "maybeboard": 0,
     "sideboard": 0,
     "total": 100

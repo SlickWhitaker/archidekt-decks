@@ -71,7 +71,6 @@ Ruinous Ultimatum
 Sacred Foundry
 Savai Triome
 Scrubland
-Selfless Squire
 Sheoldred, the Apocalypse
 Skullclamp
 Smothering Tithe
@@ -91,4 +90,5 @@ Vault of Champions
 Windborn Muse
 Windswept Heath
 Xantcha, Sleeper Agent
+Pariah
 Repercussion

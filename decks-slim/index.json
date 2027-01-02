@@ -377,7 +377,7 @@
       "namesFile": "25646635.names.txt",
       "cardsFile": "25646635.cards.jsonl",
       "metaFile": "25646635.meta.json",
-      "fullBytes": 320668,
+      "fullBytes": 320669,
       "analysisBytes": 33394,
       "reductionPercent": 89.6
     },
@@ -558,9 +558,9 @@
       "namesFile": "28851479.names.txt",
       "cardsFile": "28851479.cards.jsonl",
       "metaFile": "28851479.meta.json",
-      "fullBytes": 304672,
-      "analysisBytes": 30681,
-      "reductionPercent": 89.9
+      "fullBytes": 304498,
+      "analysisBytes": 30318,
+      "reductionPercent": 90.0
     },
     {
       "id": 28852937,
@@ -609,8 +609,8 @@
       "namesFile": "28854021.names.txt",
       "cardsFile": "28854021.cards.jsonl",
       "metaFile": "28854021.meta.json",
-      "fullBytes": 311495,
-      "analysisBytes": 31804,
+      "fullBytes": 311505,
+      "analysisBytes": 31717,
       "reductionPercent": 89.8
     },
     {
@@ -635,8 +635,8 @@
       "namesFile": "28854037.names.txt",
       "cardsFile": "28854037.cards.jsonl",
       "metaFile": "28854037.meta.json",
-      "fullBytes": 295371,
-      "analysisBytes": 28365,
+      "fullBytes": 295084,
+      "analysisBytes": 28241,
       "reductionPercent": 90.4
     },
     {
@@ -736,8 +736,8 @@
       "namesFile": "29276763.names.txt",
       "cardsFile": "29276763.cards.jsonl",
       "metaFile": "29276763.meta.json",
-      "fullBytes": 265662,
-      "analysisBytes": 26956,
+      "fullBytes": 266497,
+      "analysisBytes": 26950,
       "reductionPercent": 89.9
     },
     {
@@ -906,7 +906,6 @@
         "Beseech the Mirror",
         "Orcish Bowmasters",
         "Chatterfang, Squirrel General",
-        "Faithless Looting",
         "Artifact Mutation",
         "General Kreat, the Boltbringer"
       ],
@@ -916,8 +915,8 @@
         "Red"
       ],
       "counts": {
-        "main": 14,
-        "commander": 86,
+        "main": 15,
+        "commander": 85,
         "maybeboard": 0,
         "sideboard": 0,
         "total": 100
@@ -925,8 +924,8 @@
       "namesFile": "29649363.names.txt",
       "cardsFile": "29649363.cards.jsonl",
       "metaFile": "29649363.meta.json",
-      "fullBytes": 320615,
-      "analysisBytes": 35404,
+      "fullBytes": 320455,
+      "analysisBytes": 35322,
       "reductionPercent": 89.0
     }
   ]
