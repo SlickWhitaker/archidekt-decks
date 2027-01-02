@@ -1049,20 +1049,6 @@
       "text": "Whenever an opponent loses life, that player mills that many cards. (Damage causes loss of life.)"
     },
     {
-      "name": "Fate Unraveler",
-      "quantity": 1,
-      "board": "main",
-      "colors": [
-        "Black"
-      ],
-      "colorIdentity": [
-        "Black"
-      ],
-      "manaValue": 4,
-      "type": "Creature Enchantment — Hag",
-      "text": "Whenever an opponent draws a card, this creature deals 1 damage to that player."
-    },
-    {
       "name": "Roiling Vortex",
       "quantity": 1,
       "board": "main",
@@ -1187,6 +1173,20 @@
       "manaValue": 0,
       "type": "Land — Swamp Mountain",
       "text": "({T}: Add {B} or {R}.)\nThis land enters tapped unless your opponents control eight or more lands."
+    },
+    {
+      "name": "The Red Terror",
+      "quantity": 1,
+      "board": "main",
+      "colors": [
+        "Red"
+      ],
+      "colorIdentity": [
+        "Red"
+      ],
+      "manaValue": 4,
+      "type": "Legendary Creature — Tyranid",
+      "text": "Advanced Species — Whenever a red source you control deals damage to one or more permanents and/or players, put a +1/+1 counter on The Red Terror."
     }
   ]
 }

@@ -76,7 +76,6 @@ Mana Vault
 Valgavoth, Harrower of Souls
 Vito, Thorn of the Dusk Rose
 Mindcrank
-Fate Unraveler
 Roiling Vortex
 Demonic Tutor
 Dark Ritual
@@ -86,3 +85,4 @@ Dualcaster Mage
 Rakdos Signet
 Mogis, God of Slaughter
 Turbulent Crater
+The Red Terror
